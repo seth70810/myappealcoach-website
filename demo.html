@@ -6251,7 +6251,7 @@ function injectConfigExtras(d){
   const banner=d.createElement('div'); banner.id='tour-banner';
   banner.innerHTML='<div class="tb-welcome" id="tb-welcome"><b>Welcome to MyAppealCoach.</b> Subscribe to a plan, log into your account, or buy a single use to begin.</div>'
     +'<div class="tb-btns"><button class="tb-btn tb-subscribe">Subscribe</button><button class="tb-btn tb-login" id="login-btn">Log in</button><button class="tb-btn tb-single">Buy single use ($25)</button><button class="tb-btn tb-free">Try for free</button></div>'
-    +'<div class="tb-nav">Writing Coach&nbsp;&nbsp;·&nbsp;&nbsp;Table of Authorities&nbsp;&nbsp;·&nbsp;&nbsp;<span class="on">Moot Court Simulator</span>&nbsp;&nbsp;·&nbsp;&nbsp;Hot Bench Prep&nbsp;&nbsp;·&nbsp;&nbsp;Oral Argument Outline</div>';
+    +'<div class="tb-nav"><span class="on">Moot Court Simulator</span>&nbsp;&nbsp;·&nbsp;&nbsp;Listen to My Case&nbsp;&nbsp;·&nbsp;&nbsp;Rebuttal Practice&nbsp;&nbsp;·&nbsp;&nbsp;Writing Tools</div>';
   if(scene) scene.insertBefore(banner, scene.firstChild);
   // "Choose your practice" toggle — placed after the opponent's-brief field.
   const opp=d.getElementById('upload-opp'); const oppField=opp?opp.closest('.mr-field'):null;
