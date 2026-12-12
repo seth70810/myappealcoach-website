@@ -1370,11 +1370,11 @@ const GUIDES = {
         {t:'Admission fee <b>$200</b>. <span class="verifyflag">Confirm against the current Rules.</span>', cites:[S('5','Sup. Ct. R. 5')]}
       ]},
       {type:'steps', icon:'&#128220;', title:'How to file', items:[
-        {t:'File <b>40 printed booklets</b> with the Clerk <b>and</b> submit electronically through the Court’s system at <a href="https://efile.supremecourt.gov" target="_blank" rel="noopener">efile.supremecourt.gov</a> per the Clerk’s guidelines.', cites:[S('29','Sup. Ct. R. 29')]},
+        {t:'File <b>40 printed booklets</b> with the Clerk <b>and</b> submit electronically through the Court’s system at <a href="https://file.supremecourt.gov" target="_blank" rel="noopener">file.supremecourt.gov</a> per the Clerk’s guidelines.', cites:[S('29','Sup. Ct. R. 29')]},
         {t:'Serve three copies on each represented party.', cites:[S('33','Sup. Ct. R. 33.1')]}
       ]},
       {type:'tips', icon:'&#128161;', title:'Official guides', items:[
-        {t:'<a href="https://www.supremecourt.gov/filingandrules/2026RulesoftheCourt_WEB.pdf" target="_blank" rel="noopener">Rules of the Supreme Court</a>; <a href="https://www.supremecourt.gov/casehand/guideforcounsel.pdf" target="_blank" rel="noopener">Guide for Counsel</a>; <a href="https://efile.supremecourt.gov" target="_blank" rel="noopener">Electronic filing portal</a>.'}
+        {t:'<a href="https://www.supremecourt.gov/filingandrules/2026RulesoftheCourt_WEB.pdf" target="_blank" rel="noopener">Rules of the Supreme Court</a>; <a href="https://www.supremecourt.gov/casehand/guideforcounsel.pdf" target="_blank" rel="noopener">Guide for Counsel</a>; <a href="https://file.supremecourt.gov" target="_blank" rel="noopener">Electronic filing portal</a>.'}
       ]}
     ]},
 
@@ -1646,15 +1646,15 @@ const H={
   c6:'https://www.ca6.uscourts.gov/rules-and-procedures',
   c8:'https://ecf.ca8.uscourts.gov/newrules/coa/localrules.pdf',
   c9:'https://cdn.ca9.uscourts.gov/datastore/uploads/rules/frap.pdf',
-  c10:'https://www.ca10.uscourts.gov/sites/ca10/files/clerk/2026Rules.pdf',
-  c11:'https://www.ca11.uscourts.gov/sites/default/files/courtdocs/clk/Rules_Bookmarked.DEC25.pdf',
+  c10:'https://www.ca10.uscourts.gov/clerk/rules',
+  c11:'https://www.ca11.uscourts.gov/rules-procedures',
   cF:'https://www.cafc.uscourts.gov/wp-content/uploads/RulesProceduresAndForms/FederalCircuitRules/FederalCircuitRulesofPractice.pdf'
 };
 const CIRCUIT_DATA = {
   '1': {
     admission:[{type:'checklist', title:'First Circuit bar admission', items:[
       {t:'Admission to this court’s bar is a prerequisite to filing motions, briefs, or arguing; there is no general pro hac vice.', cites:[L('1st Cir. R. 46.0',H.c1)]},
-      {t:'Distinctive <b>$50 local admission fee</b> on top of the national fee, paid via CM/ECF. <span class="verifyflag">Confirm current national total.</span>', cites:[L('1st Cir. R. 46.0(a)',H.c1)]},
+      {t:'Fee <b>$271</b> ($221 national + a distinctive <b>$50 local admission fee</b>), paid via CM/ECF.', cites:[L('1st Cir. R. 46.0(a)',H.c1)]},
       {t:'File the <a href="https://www.ca1.uscourts.gov/sites/ca1/files/admission.pdf" target="_blank" rel="noopener">Application and Oath for Admission to Practice</a>; eligibility follows FRAP 46.', cites:[{type:'rule',label:'FRAP 46',url:LII+'46'}]}
     ]}],
     efiling:[{type:'steps', title:'Log in and e-file (mandatory for attorneys)', items:[
@@ -1679,7 +1679,7 @@ const CIRCUIT_DATA = {
   '2': {
     admission:[{type:'checklist', title:'Second Circuit bar admission', items:[
       {t:'Bar admission is required to file; the court has <b>no pro hac vice</b> — counsel must be fully admitted.', cites:[L('2d Cir. R. 46.1',H.c2)]},
-      {t:'Admission fee <b>$221</b>, paid via pay.gov; renew every 5 years. Use the Attorney Admission Application + Oath + Sponsor’s Motion.', cites:[L('2d Cir. R. 46.1',H.c2)]}
+      {t:'Admission fee <b>$232</b>, paid via pay.gov; renew every 5 years. Use the Attorney Admission Application + Oath + Sponsor’s Motion.', cites:[L('2d Cir. R. 46.1',H.c2)]}
     ]}],
     efiling:[{type:'steps', title:'Log in and e-file (mandatory for counsel)', items:[
       {t:'CM/ECF <a href="https://ecf.ca2.uscourts.gov" target="_blank" rel="noopener">ecf.ca2.uscourts.gov</a>; register as a Filing User via PACER.', cites:[L('2d Cir. R. 25.1',H.c2)]},
@@ -1706,7 +1706,7 @@ const CIRCUIT_DATA = {
   },
   '3': {
     admission:[{type:'checklist', title:'Third Circuit bar admission', items:[
-      {t:'Admission required; requires an original certificate of good standing dated within 1 year. Fee <b>$239</b>. Apply via PACER or paper with a notarized oath + Sponsor’s Motion (the clerk can supply a sponsor).', cites:[L('3d Cir. L.A.R. 46',H.c3)]},
+      {t:'Admission required; requires an original certificate of good standing dated within 1 year. Fee <b>$261</b>. Apply via PACER or paper with a notarized oath + Sponsor’s Motion (the clerk can supply a sponsor).', cites:[L('3d Cir. L.A.R. 46',H.c3)]},
       {t:'Pro hac vice is <b>not</b> generally available (only for court-appointed pro bono counsel).', cites:[L('3d Cir. L.A.R. 46',H.c3)]}
     ]}],
     efiling:[{type:'steps', title:'Log in and e-file (mandatory for attorney filers)', items:[
@@ -1730,7 +1730,7 @@ const CIRCUIT_DATA = {
   '4': {
     admission:[{type:'checklist', title:'Fourth Circuit bar admission', items:[
       {t:'Admission required; the court does <b>not</b> admit attorneys pro hac vice. File the Application for Admission on a member’s motion, with a notarized oath.', cites:[L('4th Cir. R. 46(a)',H.c4)]},
-      {t:'Fee <b>$249</b>; waived for CJA/appointed counsel, U.S. government counsel, and judicial law clerks. Apply online after registering a Fourth Circuit PACER account.', cites:[L('4th Cir. R. 46(b)',H.c4)]}
+      {t:'Fee <b>$271</b>; waived for CJA/appointed counsel, U.S. government counsel, and judicial law clerks. Apply online after registering a Fourth Circuit PACER account.', cites:[L('4th Cir. R. 46(b)',H.c4)]}
     ]}],
     efiling:[{type:'steps', title:'Log in and e-file (mandatory for counsel)', items:[
       {t:'CM/ECF <a href="https://ecf.ca4.uscourts.gov" target="_blank" rel="noopener">ecf.ca4.uscourts.gov</a>; an upgraded PACER account is required.', cites:[L('4th Cir. R. 25(a)',H.c4)]},
@@ -1752,7 +1752,7 @@ const CIRCUIT_DATA = {
   '6': {
     admission:[{type:'checklist', title:'Sixth Circuit bar admission', items:[
       {t:'Admission required before filing or arguing. Apply via Form 6CA-14 through CM/ECF, with a notarized oath and a motion by a Sixth Circuit bar member (or a certificate of good standing if no sponsor).', cites:[L('6 Cir. R. 46',H.c6)]},
-      {t:'Fee = national + <b>$50 local</b> (~$249); electronic payment only. No pro hac vice (DOJ/government counsel may appear without admission).', cites:[L('6 Cir. R. 46',H.c6)]}
+      {t:'Fee = $221 national + <b>$50 local</b> (~$271); electronic payment only. <span class="verifyflag">Confirm current total.</span> No pro hac vice (DOJ/government counsel may appear without admission).', cites:[L('6 Cir. R. 46',H.c6)]}
     ]}],
     efiling:[{type:'steps', title:'Log in and e-file (mandatory for counsel)', items:[
       {t:'CM/ECF <a href="https://ecf.ca6.uscourts.gov" target="_blank" rel="noopener">ecf.ca6.uscourts.gov</a>; an individual NextGen PACER account is required.', cites:[L('6 Cir. R. 25',H.c6)]},
@@ -1774,7 +1774,7 @@ const CIRCUIT_DATA = {
   },
   '8': {
     admission:[{type:'checklist', title:'Eighth Circuit bar admission', items:[
-      {t:'Admission required. Fee <b>$239</b> (re-registration $10). Apply via the fillable Admission Form or online through the CM/ECF "Utilities" tab.', cites:[L('8th Cir. R. 46A',H.c8)]}
+      {t:'Admission required. Fee <b>$261</b> (readmission $10). Apply via the fillable Admission Form or online through the CM/ECF "Utilities" tab.', cites:[L('8th Cir. R. 46A',H.c8)]}
     ]}],
     efiling:[{type:'steps', title:'Log in and e-file (mandatory for attorneys)', items:[
       {t:'CM/ECF (NextGen) <a href="https://ecf.ca8.uscourts.gov" target="_blank" rel="noopener">ecf.ca8.uscourts.gov</a>; each attorney needs their own upgraded PACER account.', cites:[L('8th Cir. R. 25A',H.c8)]},
@@ -1796,7 +1796,7 @@ const CIRCUIT_DATA = {
   },
   '9': {
     admission:[{type:'checklist', title:'Ninth Circuit bar admission', items:[
-      {t:'Admission required; eligibility = good standing in SCOTUS, another circuit, a U.S. district court, or a state’s highest court. One-time fee <b>$230</b> (waived for government attorneys).', cites:[{type:'rule',label:'FRAP 46',url:LII+'46'}]},
+      {t:'Admission required; eligibility = good standing in SCOTUS, another circuit, a U.S. district court, or a state’s highest court. One-time fee <b>$275</b> (waived for government attorneys).', cites:[{type:'rule',label:'FRAP 46',url:LII+'46'}]},
       {t:'Use <b>Form 31</b> (Application and Oath) via CM/ECF (Utilities &gt; Bar Admission).', cites:[L('9th Cir. R. 46-1',H.c9)]}
     ]}],
     efiling:[{type:'steps', title:'Log in and e-file', items:[
@@ -1819,7 +1819,7 @@ const CIRCUIT_DATA = {
   },
   '10': {
     admission:[{type:'checklist', title:'Tenth Circuit bar admission', items:[
-      {t:'Admission required for all counsel who appear; no pro hac vice. Fee <b>$225</b>; admission is permanent (no renewal).', cites:[L('10th Cir. R. 46.2',H.c10)]},
+      {t:'Admission required for all counsel who appear; no pro hac vice. Fee <b>$250</b>; admission is permanent (no renewal).', cites:[L('10th Cir. R. 46.2',H.c10)]},
       {t:'Apply through the ECF system using your individual NextGen PACER account.', cites:[L('10th Cir. R. 46.2',H.c10)]}
     ]}],
     efiling:[{type:'steps', title:'Log in and e-file (mandatory for counsel)', items:[
@@ -1837,12 +1837,12 @@ const CIRCUIT_DATA = {
     ]}],
     forms:[{type:'tips', title:'Tenth Circuit forms &amp; guides', items:[
       {t:'<a href="https://ca10.uscourts.gov/sites/ca10/files/documents/downloads/brief%20and%20appendix%20checklist%202026_0.pdf" target="_blank" rel="noopener">Briefing &amp; Appendix Checklist</a>; <a href="https://www.ca10.uscourts.gov/sites/ca10/files/documents/downloads/QRG-AppendixRequirementsFinal.pdf" target="_blank" rel="noopener">Appendix Requirements Quick Reference</a>.'},
-      {t:'<a href="https://www.ca10.uscourts.gov/sites/ca10/files/clerk/2026Rules.pdf" target="_blank" rel="noopener">FRAP + 10th Cir. Rules</a>; <a href="https://www.ca10.uscourts.gov/forms/all" target="_blank" rel="noopener">All Forms</a>.'}
+      {t:'<a href="https://www.ca10.uscourts.gov/clerk/rules" target="_blank" rel="noopener">FRAP + 10th Cir. Rules</a>; <a href="https://www.ca10.uscourts.gov/forms/all" target="_blank" rel="noopener">All Forms</a>.'}
     ]}]
   },
   '11': {
     admission:[{type:'checklist', title:'Eleventh Circuit bar admission', items:[
-      {t:'Only admitted attorneys may practice; apply via the online application and pay through PACER. Fee ~$239. <span class="verifyflag">Confirm current fee.</span>', cites:[L('11th Cir. R. 46-1',H.c11)]},
+      {t:'Only admitted attorneys may practice; apply via the online application and pay through PACER. Fee <b>$261</b> ($221 national + $40 local).', cites:[L('11th Cir. R. 46-1',H.c11)]},
       {t:'Pro hac vice is narrow: only non-appointed attorneys representing a client pro bono, max twice, $50 fee.', cites:[L('11th Cir. R. 46-4',H.c11)]}
     ]}],
     efiling:[{type:'steps', title:'Log in and e-file (mandatory for counsel)', items:[
@@ -1858,17 +1858,17 @@ const CIRCUIT_DATA = {
         {t:'The appendix includes only the items required by FRAP 30(a)(1); due within 7 days of the appellant’s principal brief (appellee may file a supplemental appendix within 7 days of its brief).', cites:[L('11th Cir. R. 30-1',H.c11)]}
       ]},
       {type:'note', title:'Certificate of Interested Persons (CIP) — distinctive',
-        body:'Every brief, petition, motion, response, and rehearing petition must begin with a <b>Certificate of Interested Persons and Corporate Disclosure Statement</b> listing all trial judges, attorneys, persons, firms, partnerships, and corporations with an interest, plus corporate parents and any publicly held company owning ≥10% of stock. Appellants file within 14 days of docketing, others within 28 days; counsel also complete the <b>web-based CIP</b> the same day.',
-        cites:[L('11th Cir. R. 26.1',H.c11),L('11th Cir. R. 28-1',H.c11)]}
+        body:'Each party must file a <b>Certificate of Interested Persons and Corporate Disclosure Statement</b> listing all trial judges, attorneys, persons, firms, partnerships, and corporations with an interest, plus corporate parents and any publicly held company owning ≥10% of stock. Appellants file within 14 days of docketing and all other parties within 28 days, or with the party’s first filing if that is earlier. In a petition that starts a case in the court, the petitioner files it with the petition. Amici include one in every brief and motion. Counsel also complete the <b>web-based CIP</b> the same day.',
+        cites:[L('11th Cir. R. 26.1-1',H.c11),L('11th Cir. R. 26.1-2',H.c11)]}
     ],
     forms:[{type:'tips', title:'Eleventh Circuit forms &amp; guides', items:[
-      {t:'<a href="https://www.ca11.uscourts.gov/sites/default/files/courtdocs/clk/CIP_Form.DEC25.pdf" target="_blank" rel="noopener">CIP form (counsel)</a>; <a href="https://www.ca11.uscourts.gov/sites/default/files/courtdocs/clk/Appendix%20Instructions%20and%20Checklists.APR25.pdf" target="_blank" rel="noopener">Appendix Instructions &amp; Checklists</a>.'},
-      {t:'<a href="https://www.ca11.uscourts.gov/sites/default/files/courtdocs/clk/Rules_Bookmarked.DEC25.pdf" target="_blank" rel="noopener">Local Rules (bookmarked)</a>; <a href="https://www.ca11.uscourts.gov/forms-information" target="_blank" rel="noopener">Forms &amp; information</a>.'}
+      {t:'<a href="https://www.ca11.uscourts.gov/sites/default/files/courtdocs/clk/CIP%20Form.JUN26.pdf" target="_blank" rel="noopener">CIP form (counsel)</a>; <a href="https://www.ca11.uscourts.gov/sites/default/files/courtdocs/clk/Appendix%20Instructions%20and%20Checklists.APR25.pdf" target="_blank" rel="noopener">Appendix Instructions &amp; Checklists</a>.'},
+      {t:'<a href="https://www.ca11.uscourts.gov/rules-procedures" target="_blank" rel="noopener">FRAP, 11th Cir. Rules, and IOPs</a>; <a href="https://www.ca11.uscourts.gov/forms-information" target="_blank" rel="noopener">Forms &amp; information</a>.'}
     ]}]
   },
   'FED': {
     admission:[{type:'checklist', title:'Federal Circuit bar admission', items:[
-      {t:'Admission to the Federal Circuit bar is required to file; membership requires admission to a state bar or another federal court in good standing. Use <b>Form 21</b>; fee <b>$300</b> (includes a $101 local fee); certificate of good standing if applying without a sponsor.', cites:[L('Fed. Cir. R. 46',H.cF)]}
+      {t:'Admission to the Federal Circuit bar is required to file; membership requires admission to a state bar or another federal court in good standing. Use <b>Form 21</b>; fee <b>$322</b> (includes a $101 local fee); certificate of good standing if applying without a sponsor.', cites:[L('Fed. Cir. R. 46',H.cF)]}
     ]}],
     efiling:[{type:'steps', title:'Log in and e-file', items:[
       {t:'CM/ECF <a href="https://ecf.cafc.uscourts.gov" target="_blank" rel="noopener">ecf.cafc.uscourts.gov</a>; login uses PACER credentials; effectively mandatory for counsel.', cites:[L('Fed. Cir. R. 25',H.cF)]},
@@ -1891,7 +1891,7 @@ const CIRCUIT_DATA = {
   '7': {
     admission:[{type:'checklist', title:'Seventh Circuit bar admission', items:[
       {t:'The lead attorney for each represented party must be admitted; there is <b>no pro hac vice</b> (federal-government attorneys may appear without admission).', cites:[L('7th Cir. R. 46(a)','https://www.ca7.uscourts.gov/pages/LandingPage.php?page=circuit-rules')]},
-      {t:'Apply by the later of 30 days after docketing or 15 days after being retained; anyone giving oral argument must be admitted before the appellee’s brief. Fee <b>$214</b> ($199 + $15 local).', cites:[L('7th Cir. R. 46(a)(1)','https://www.ca7.uscourts.gov/pages/LandingPage.php?page=circuit-rules')]}
+      {t:'Apply by the later of 30 days after docketing or 15 days after being retained; anyone giving oral argument must be admitted before the appellee’s brief. Fee <b>$270</b> ($221 + $49 local).', cites:[L('7th Cir. R. 46(a)(1)','https://www.ca7.uscourts.gov/pages/LandingPage.php?page=circuit-rules')]}
     ]}],
     efiling:[{type:'steps', title:'Log in and e-file (mandatory for counsel)', items:[
       {t:'CM/ECF (NextGen) <a href="https://ecf.ca7.uscourts.gov" target="_blank" rel="noopener">ecf.ca7.uscourts.gov</a>; a linked PACER account plus ECF registration. "All documents must be filed and served electronically."', cites:[L('7th Cir. R. 25(a)','https://www.ca7.uscourts.gov/pages/LandingPage.php?page=circuit-rules')]},
@@ -1914,27 +1914,27 @@ const CIRCUIT_DATA = {
   },
   'DC': {
     admission:[{type:'checklist', title:'D.C. Circuit bar admission', items:[
-      {t:'Admission requires good standing in the bar of a state’s highest court or another federal court; the certificate of good standing must be issued within 60 days of filing.', cites:[L('D.C. Cir. R. 46','https://www.cadc.uscourts.gov/sites/cadc/files/rules-RulesFRAP20251204.pdf')]},
-      {t:'Submit the Application for Admission via CM/ECF after PACER registration. Fee <b>$249</b> ($199 + $50 local); waived for U.S.-employed attorneys and former court clerks/staff attorneys.', cites:[L('D.C. Cir. R. 46','https://www.cadc.uscourts.gov/court-fees')]},
+      {t:'Admission requires good standing in the bar of a state’s highest court or another federal court; the certificate of good standing must be issued within 60 days of filing.', cites:[L('D.C. Cir. R. 46','https://www.cadc.uscourts.gov/circuit-rules-procedures')]},
+      {t:'Submit the Application for Admission via CM/ECF after PACER registration. Fee <b>$271</b> ($221 + $50 local); waived for U.S.-employed attorneys and former court clerks/staff attorneys.', cites:[L('D.C. Cir. R. 46','https://www.cadc.uscourts.gov/court-fees')]},
       {t:'Pro hac vice uses a "Statement of Sponsor" (a sponsor is required).', cites:[L('D.C. Cir. R. 46','https://www.cadc.uscourts.gov/forms-title')]}
     ]}],
     efiling:[{type:'steps', title:'Log in and e-file (mandatory for counsel)', items:[
-      {t:'CM/ECF <a href="https://ecf.cadc.uscourts.gov" target="_blank" rel="noopener">ecf.cadc.uscourts.gov</a>; a PACER account is required to register as a filer and to view dockets.', cites:[L('D.C. Cir. R. 25','https://www.cadc.uscourts.gov/sites/cadc/files/rules-RulesFRAP20251204.pdf')]}
+      {t:'CM/ECF <a href="https://ecf.cadc.uscourts.gov" target="_blank" rel="noopener">ecf.cadc.uscourts.gov</a>; a PACER account is required to register as a filer and to view dockets.', cites:[L('D.C. Cir. R. 25','https://www.cadc.uscourts.gov/circuit-rules-procedures')]}
     ]}],
     record:[{type:'steps', title:'Record — court appeals and agency petitions', items:[
-      {t:'District-court appeals: the record is composed and the transcript ordered under FRAP 10, forwarded under FRAP 11 and the local rules.', cites:[L('D.C. Cir. R. 10','https://www.cadc.uscourts.gov/sites/cadc/files/rules-RulesFRAP20251204.pdf')]},
-      {t:'Agency petitions for review (a large share of the docket): the agency files the record — the original/certified copy or a certified list — with the circuit clerk.', cites:[L('D.C. Cir. R. 17','https://www.cadc.uscourts.gov/sites/cadc/files/rules-RulesFRAP20251204.pdf'),{type:'rule',label:'FRAP 17',url:LII+'17'}]}
+      {t:'District-court appeals: the record is composed and the transcript ordered under FRAP 10, forwarded under FRAP 11 and the local rules.', cites:[L('D.C. Cir. R. 10','https://www.cadc.uscourts.gov/circuit-rules-procedures')]},
+      {t:'Agency petitions for review (a large share of the docket): the agency files the record — the original/certified copy or a certified list — with the circuit clerk.', cites:[L('D.C. Cir. R. 17','https://www.cadc.uscourts.gov/circuit-rules-procedures'),{type:'rule',label:'FRAP 17',url:LII+'17'}]}
     ]}],
     excerpts:[
       {type:'checklist', title:'Deferred appendix', items:[
-        {t:'The appendix may be <b>deferred</b> until after the briefs; when deferred, initial briefs are filed with the original only (vs. original + 8 copies when not deferred). Sealed material requires two separate versions.', cites:[L('D.C. Cir. R. 30','https://www.cadc.uscourts.gov/sites/cadc/files/rules-RulesFRAP20251204.pdf')]}
+        {t:'The appendix may be <b>deferred</b> until after the briefs; when deferred, initial briefs are filed with the original only (vs. original + 8 copies when not deferred). Sealed material requires two separate versions.', cites:[L('D.C. Cir. R. 30','https://www.cadc.uscourts.gov/circuit-rules-procedures')]}
       ]},
       {type:'note', title:'Certificate as to Parties, Rulings, and Related Cases — distinctive',
         body:'Every principal brief must open with a certificate in separate paragraphs listing (A) all parties, intervenors, and amici below and in this court; (B) the rulings under review; and (C) related cases. It does not count toward the length limit.',
-        cites:[L('D.C. Cir. R. 28(a)(1)','https://www.cadc.uscourts.gov/sites/cadc/files/rules-RulesFRAP20251204.pdf')]}
+        cites:[L('D.C. Cir. R. 28(a)(1)','https://www.cadc.uscourts.gov/circuit-rules-procedures')]}
     ],
     forms:[{type:'tips', title:'D.C. Circuit forms &amp; guides', items:[
-      {t:'<a href="https://www.cadc.uscourts.gov/sites/cadc/files/rules-RulesFRAP20251204.pdf" target="_blank" rel="noopener">Circuit Rules (FRAP + local)</a>; <a href="https://www.cadc.uscourts.gov/sites/cadc/files/rules-Handbook20251204.pdf" target="_blank" rel="noopener">Handbook of Practice and Internal Procedures</a>.'},
+      {t:'<a href="https://www.cadc.uscourts.gov/circuit-rules-procedures" target="_blank" rel="noopener">Circuit Rules (FRAP + local)</a>; <a href="https://www.cadc.uscourts.gov/circuit-rules-procedures" target="_blank" rel="noopener">Handbook of Practice and Internal Procedures</a>.'},
       {t:'<a href="https://www.cadc.uscourts.gov/sites/cadc/files/atty-Brief%20Compliance%20Checklist.pdf" target="_blank" rel="noopener">Brief Compliance Checklist</a>; <a href="https://www.cadc.uscourts.gov/forms-title" target="_blank" rel="noopener">Forms by title</a>.'}
     ]}]
   },
@@ -1943,9 +1943,9 @@ const CIRCUIT_DATA = {
       {type:'checklist', title:'Fifth Circuit bar admission (required before you can file)', items:[
         {t:'You must be admitted to the Fifth Circuit bar to file — the court does <b>not</b> use case-by-case pro hac vice for filing counsel.', cites:[L('5th Cir. R. 46'),L('5th Cir. R. 46.1')]},
         {t:'Eligibility: in good standing before the U.S. Supreme Court, a state high court, another U.S. court of appeals, or a U.S. district court, and of good moral and professional character; a certificate of good standing is required.', cites:[L('5th Cir. R. 46')]},
-        {t:'File the <a href="https://www.ca5.uscourts.gov/docs/default-source/forms/application-and-oath-for-new-admissions.pdf" target="_blank" rel="noopener">Application and Oath for Admission</a> and pay the <b>$249</b> fee via Pay.gov through NextGen.', cites:[L('5th Cir. R. 46')]},
+        {t:'File the <a href="https://www.ca5.uscourts.gov/docs/default-source/forms/application-and-oath-for-new-admissions.pdf" target="_blank" rel="noopener">Application and Oath for Admission</a> and pay the <b>$271</b> fee ($221 national + $50 local) via Pay.gov through NextGen.', cites:[L('5th Cir. R. 46')]},
         {t:'Fee waived for CJA/appointed counsel, federal-government attorneys, current Fifth Circuit law clerks, and certain military attorneys; R. 46.1 also waives it for newly admitted LA/MS/TX lawyers and JAG officers on initial extended active duty.', cites:[L('5th Cir. R. 46.1')]},
-        {t:'Membership must be renewed every five years. <span class="verifyflag">Renewal fee amount/payee — attorney to confirm against the current fee schedule</span>', cites:[L('5th Cir. R. 46')]}
+        {t:'Membership must be renewed every five years; the renewal fee is <b>$50</b>.', cites:[L('5th Cir. R. 46')]}
       ]}
     ],
     efiling:[
