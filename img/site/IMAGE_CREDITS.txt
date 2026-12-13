@@ -15,3 +15,4 @@ texas-courtroom.jpg
   resized to 1600x1200.
 
 img/fifth-circuit/StJohn.jpg — Judge Anna St. John, Feb 4, 2026 hearing. U.S. Senate Judiciary Committee; listed as public domain on Wikimedia Commons (File:Anna_St._John.png). Cropped. Replace with the official portrait when the court posts one.
+img/fifth-circuit/Clement.jpg — Judge Edith Brown Clement. U.S. District Court for the Eastern District of Louisiana; public domain (U.S. courts) on Wikimedia Commons (File:Edith_Brown_Clement.jpg). Cropped.
