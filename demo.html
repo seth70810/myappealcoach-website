@@ -333,7 +333,7 @@ body.gate-open{overflow:hidden}
   <div class="wrap">
     <h1>Appellate Navigator</h1>
     <p class="sub">An interactive guide to the Federal Rules of Appellate Procedure for practicing appellate counsel.</p>
-    <span class="badge" id="verStamp">Rules current as of Dec.&nbsp;1, 2024 restyling &middot; verify local rules before filing</span>
+    <span class="badge" id="verStamp">Checked against the FRAP amendments effective Dec.&nbsp;1, 2026 &middot; verify local rules before filing</span>
   </div>
 </header>
 <div class="disclaimer"><div class="wrap">
@@ -434,9 +434,12 @@ body.gate-open{overflow:hidden}
 
 </main>
 
-<footer class="foot"><div class="wrap">
-  <span>Appellate Navigator. This app is in the testing phase, and we need your help to improve. If you find an error or have a suggestion, please click here: </span>
+<div class="wrap" style="text-align:center;font-size:.9rem;color:#555;padding:14px 0 2px;">
+  <span>Appellate Navigator is in the testing phase, and we need your help to improve. If you find an error or have a suggestion, please click here: </span>
   <button type="button" class="nav-trouble-btn" onclick="openNavTrouble()">Trouble?</button>
+</div>
+<footer class="foot"><div class="wrap">
+  <span>&copy; 2026 MyAppealCoach &middot; <a href="https://app.myappealcoach.com/terms" target="_blank" rel="noopener">Terms of Use</a> &middot; <a href="https://app.myappealcoach.com/privacy" target="_blank" rel="noopener">Privacy Policy</a></span>
 </div></footer>
 
 <style>
@@ -1183,7 +1186,7 @@ const GUIDES = {
         {t:'Obtain the district court’s written § 1292(b) statement (often via motion to certify).', cites:[CITE.s1292b]},
         {t:'File a petition for permission to appeal with the circuit clerk within 10 days after entry of the certified order.', detail:'This 10-day window is statutory and strict.', cites:[CITE.s1292b,Rr(5)]},
         {t:'The petition must state the facts, the question presented, the relief sought, and why the appeal should be allowed; attach the order and any opinion.', cites:[{type:'rule',label:'FRAP 5(b)',url:LII+'5'}]},
-        {t:'An answer or cross-petition may be filed within 10 days after service. Petition/answer limited to 5,200 words.', cites:[{type:'rule',label:'FRAP 5(b)(2)',url:LII+'5'}]},
+        {t:'An answer or cross-petition may be filed within 10 days after service. Petition/answer limited to 5,200 words. The petition is decided without oral argument unless the court orders otherwise.', cites:[{type:'rule',label:'FRAP 5(b)(2)',url:LII+'5'},{type:'rule',label:'FRAP 5(c)',url:LII+'5'},{type:'rule',label:'FRAP 5(b)(3)',url:LII+'5'}]},
         {t:'If permission is granted, no separate notice of appeal is needed; pay fees within 14 days.', cites:[{type:'rule',label:'FRAP 5(d)',url:LII+'5'}]}
       ]},
       {type:'circuit', topic:'efiling', title:'How to log in and file'},
@@ -1228,7 +1231,8 @@ const GUIDES = {
         {t:'State the relief sought, the issues presented, the facts necessary to understand them, and why the writ should issue.', cites:[{type:'rule',label:'FRAP 21(a)(2)',url:LII+'21'}]},
         {t:'Serve all parties to the trial-court proceeding and furnish a copy to the trial judge; pay the docketing fee.', cites:[{type:'rule',label:'FRAP 21(a)(1)',url:LII+'21'}]},
         {t:'Attach copies of the challenged order/opinion and the essential parts of the record.', cites:[{type:'rule',label:'FRAP 21(a)(2)(C)',url:LII+'21'}]},
-        {t:'Length limit: 7,800 words (computer-generated) or 30 pages.', cites:[{type:'rule',label:'FRAP 21(d)',url:LII+'21'}]}
+        {t:'Length limit: 7,800 words (computer-generated) or 30 pages.', cites:[{type:'rule',label:'FRAP 21(d)',url:LII+'21'}]},
+        {t:'<b>What happens next:</b> the court may deny the petition without an answer; otherwise it orders the respondent to answer within a fixed time. The trial judge may address the petition only if the court of appeals invites or orders it. The proceeding gets preference over ordinary civil cases.', cites:[{type:'rule',label:'FRAP 21(b)',url:LII+'21'}]}
       ]},
       {type:'circuit', topic:'efiling', title:'How to log in and file'},
       {type:'templates', icon:'&#128190;', title:'Templates', items:['certCompliance']},
@@ -1241,12 +1245,14 @@ const GUIDES = {
       RESTYLE_FLAG,
       {type:'deadlines', icon:'&#9203;', title:'Deadline', rows:[
         {event:'Petition for panel rehearing', when:'14 days after entry of judgment', cite:{type:'rule',label:'FRAP 40',url:LII+'40'}},
-        {event:'When the United States is a party', when:'45 days after entry', cite:{type:'rule',label:'FRAP 40',url:LII+'40'}}
+        {event:'Civil case in which the United States (or its agency or officer) is a party', when:'45 days after entry', cite:{type:'rule',label:'FRAP 40',url:LII+'40'}}
       ]},
       {type:'checklist', icon:'&#9989;', title:'Contents', items:[
         {t:'State with particularity each point of law or fact the petitioner believes the court overlooked or misapprehended.', cites:[{type:'rule',label:'FRAP 40(b)',url:LII+'40'}]},
         {t:'Do not reargue matters already fully considered; rehearing is not a second brief.', cites:[{type:'rule',label:'FRAP 40',url:LII+'40'}]},
-        {t:'Observe the length limit (computer-generated petitions are word-limited — confirm current figure and local rules).', cites:[{type:'rule',label:'FRAP 40(d)',url:LII+'40'}]}
+        {t:'Seeking <b>both</b> panel rehearing and rehearing en banc? File them as a <b>single document</b> unless a local rule provides otherwise.', cites:[{type:'rule',label:'FRAP 40(a)',url:LII+'40'}]},
+        {t:'<b>No response</b> may be filed unless the court requests one, and the court ordinarily will not grant the petition without requesting a response. There is no oral argument on whether to grant.', cites:[{type:'rule',label:'FRAP 40(d)(4)',url:LII+'40'},{type:'rule',label:'FRAP 40(d)(5)',url:LII+'40'}]},
+        {t:'Length limit: <b>3,900 words</b> (computer-generated) or 15 pages; check your circuit’s local rules.', cites:[{type:'rule',label:'FRAP 40(d)(3)',url:LII+'40'}]}
       ]},
       {type:'circuit', topic:'efiling', title:'How to log in and file'},
       {type:'templates', icon:'&#128190;', title:'Templates', items:['certCompliance']},
@@ -1263,10 +1269,11 @@ const GUIDES = {
         {t:'That the proceeding involves one or more questions of exceptional importance, each concisely stated.', cites:[{type:'rule',label:'FRAP 40',url:LII+'40'}]}
       ]},
       {type:'deadlines', icon:'&#9203;', title:'Deadline', rows:[
-        {event:'Petition for rehearing en banc', when:'14 days after entry (45 days if U.S. is a party)', cite:{type:'rule',label:'FRAP 40',url:LII+'40'}}
+        {event:'Petition for rehearing en banc', when:'14 days after entry (45 days in a civil case if the U.S. is a party); 3,900 words', cite:{type:'rule',label:'FRAP 40',url:LII+'40'}}
       ]},
-      {type:'note', title:'Confirm current subsection lettering',
-        body:'The precise post-2024 subsection numbering and any circuit-specific length/format limits should be confirmed against the current official rule text and your circuit’s local rules before filing. <span class="verifyflag">Attorney to verify</span>'},
+      {type:'note', title:'One document, and no response unless requested',
+        body:'A party seeking both panel rehearing and rehearing en banc must file them as a <b>single document</b> unless a local rule provides otherwise (Rule 40(a)). No response is permitted unless the court requests one (Rule 40(d)(4)). Check your circuit’s local rules for any different length or format limits.',
+        cites:[{type:'rule',label:'FRAP 40(a)',url:LII+'40'},{type:'rule',label:'FRAP 40(d)(4)',url:LII+'40'}]},
       {type:'circuit', topic:'efiling', title:'How to log in and file'}
     ]},
 
@@ -1291,7 +1298,7 @@ const GUIDES = {
         {t:'Appendix with the opinions, orders, and essential materials.', cites:[CITE.supct14]}
       ]},
       {type:'note', title:'Booklet format &amp; cover colors',
-        body:'Documents are prepared in <b>booklet format</b>: 6⅛ × 9¼-inch pages, ≥60-lb paper, 11-point type, ≥¾-inch margins. Cover colors are prescribed — petition <b>white</b>, brief in opposition <b>orange</b>, petitioner’s merits brief <b>light blue</b>, respondent’s <b>red</b>, reply <b>yellow</b>.',
+        body:'Documents are prepared in <b>booklet format</b>: 6⅛ × 9¼-inch pages, ≥60-lb paper, 12-point Century-family type (10-point footnotes), ≥¾-inch margins. Cover colors are prescribed — petition <b>white</b>, brief in opposition <b>orange</b>, petitioner’s merits brief <b>light blue</b>, respondent’s <b>red</b>, reply <b>yellow</b>.',
         cites:[S('33','Sup. Ct. R. 33.1'),S('34','Sup. Ct. R. 34')]},
       {type:'wordlimits', icon:'&#128207;', title:'Word limits (booklet format)', rows:[
         {doc:'Petition for certiorari', words:'9,000 words', pages:'&mdash;', cite:S('33','Sup. Ct. R. 33.1(g)')},
@@ -1300,7 +1307,7 @@ const GUIDES = {
         {doc:'Amicus brief (cert stage)', words:'6,000 words', pages:'&mdash;', cite:S('33','Sup. Ct. R. 33.1(g)')}
       ]},
       {type:'note', title:'Confirm against the current Rules',
-        body:'A Rules revision was adopted <b>Feb. 17, 2026</b>; the word limits and the $200 fee / 40-copy figures reflect the prior (2019/2023) text. <span class="verifyflag">Confirm against the current official Rules before filing.</span>'}
+        body:'These figures were checked against the revised Rules adopted <b>Feb. 17, 2026</b> (effective March 16, 2026). New in 2026: the list of parties and the corporate disclosure must give each entity’s <b>stock ticker symbol</b>, if any. <span class="verifyflag">Confirm against the current official Rules before filing.</span>'}
     ]},
 
   scotusBIO:{ title:'Brief in Opposition (Certiorari Stage)',
@@ -1341,13 +1348,13 @@ const GUIDES = {
       {type:'wordlimits', icon:'&#128207;', title:'Word limits (booklet format)', rows:[
         {doc:'Opening / response merits brief', words:'13,000 words', pages:'&mdash;', cite:S('33','Sup. Ct. R. 33.1(g)')},
         {doc:'Reply merits brief', words:'6,000 words', pages:'&mdash;', cite:S('33','Sup. Ct. R. 33.1(g)')},
-        {doc:'Amicus brief (merits)', words:'9,000 words', pages:'&mdash;', cite:S('33','Sup. Ct. R. 33.1(g)')}
+        {doc:'Amicus brief (merits)', words:'8,000 words (9,000 for government amici)', pages:'&mdash;', cite:S('33','Sup. Ct. R. 33.1(g)')}
       ]},
       {type:'note', title:'Joint appendix',
         body:'Petitioner files 40 copies of the joint appendix within 45 days of the grant; record designations are due within 10 days, counter-designations within 10 days after.',
         cites:[S('26','Sup. Ct. R. 26')]},
       {type:'note', title:'Confirm against the current Rules',
-        body:'Some secondary sources list merits briefs at 15,000 words (pre-2019); 13,000 is treated as current. A Rules revision was adopted Feb. 17, 2026. <span class="verifyflag">Confirm against the current official Rules before filing.</span>'}
+        body:'Some secondary sources still list merits briefs at 15,000 words (pre-2019); 13,000 is the current limit under the revised Rules effective March 16, 2026. A non-government amicus brief on the merits is limited to 8,000 words. <span class="verifyflag">Confirm against the current official Rules before filing.</span>'}
     ]},
 
   scotusApplications:{ title:'Applications & Stays to a Circuit Justice',
@@ -1367,7 +1374,7 @@ const GUIDES = {
       {type:'checklist', icon:'&#9878;', title:'Supreme Court Bar admission', items:[
         {t:'Admitted in a state’s highest court for at least <b>3 years</b> immediately before applying, in good standing with no adverse discipline in that period.', cites:[S('5','Sup. Ct. R. 5')]},
         {t:'<b>Two sponsors</b> who are members of the Supreme Court Bar, personally know you, and are not related to you.', cites:[S('5','Sup. Ct. R. 5')]},
-        {t:'Admission fee <b>$200</b>. <span class="verifyflag">Confirm against the current Rules.</span>', cites:[S('5','Sup. Ct. R. 5')]}
+        {t:'Admission fee <b>$200</b>.', cites:[S('5','Sup. Ct. R. 5')]}
       ]},
       {type:'steps', icon:'&#128220;', title:'How to file', items:[
         {t:'File <b>40 printed booklets</b> with the Clerk <b>and</b> submit electronically through the Court’s system at <a href="https://file.supremecourt.gov" target="_blank" rel="noopener">file.supremecourt.gov</a> per the Clerk’s guidelines.', cites:[S('29','Sup. Ct. R. 29')]},
@@ -1382,6 +1389,8 @@ const GUIDES = {
     subtitle:'Form, length, and timing of motions — plus a catalog of the common appellate motions and the rule that governs each.',
     sections:[
       {type:'checklist', icon:'&#9989;', title:'Form and timing', items:[
+        {t:'The motion must state with particularity the <b>grounds</b>, the <b>relief sought</b>, and the <b>legal argument</b> supporting it — all in the motion itself. A separate supporting brief must <b>not</b> be filed.', cites:[{type:'rule',label:'FRAP 27(a)(2)',url:LII+'27'}]},
+        {t:'Serve and file any supporting affidavit or paper with the motion; a motion seeking substantive relief must attach the trial court’s opinion or the agency’s decision as a separate exhibit.', cites:[{type:'rule',label:'FRAP 27(a)(2)(B)',url:LII+'27'}]},
         {t:'A response may be filed within 10 days after service of the motion; a reply within 7 days after the response.', cites:[{type:'rule',label:'FRAP 27(a)(3)',url:LII+'27'}]},
         {t:'Comply with the typeface (14-pt) and type-style rules; include a caption; a cover is not required.', cites:[{type:'rule',label:'FRAP 27(d)',url:LII+'27'}]}
       ]},
@@ -1436,23 +1445,26 @@ const GUIDES = {
     subtitle:'End the appeal by agreement or on motion.',
     sections:[
       {type:'checklist', icon:'&#9989;', title:'How', items:[
-        {t:'Before the appeal is docketed, the district court may dismiss on the appellant’s motion and terms agreed on.', cites:[{type:'rule',label:'FRAP 42(a)',url:LII+'42'}]},
-        {t:'After docketing, file a signed dismissal agreement (specifying who pays costs) or a motion to dismiss in the court of appeals.', cites:[{type:'rule',label:'FRAP 42(b)',url:LII+'42'}]}
+        {t:'Before the appeal is docketed by the circuit clerk, the <b>district court</b> may dismiss it on a stipulation signed by all parties, or on the appellant’s motion with notice to all parties.', cites:[{type:'rule',label:'FRAP 42(a)',url:LII+'42'}]},
+        {t:'After docketing — by agreement: file a signed dismissal agreement specifying how costs are to be paid, and pay any court fees due; the clerk must then dismiss.', cites:[{type:'rule',label:'FRAP 42(b)(1)',url:LII+'42'}]},
+        {t:'After docketing — by motion: the appellant may move to dismiss on terms agreed to by the parties or fixed by the court.', cites:[{type:'rule',label:'FRAP 42(b)(2)',url:LII+'42'}]},
+        {t:'Anything beyond dismissal — approving a settlement, vacating the decision below, or remanding — requires a court order. In a criminal case, check the local rule on confirming the defendant’s consent.', cites:[{type:'rule',label:'FRAP 42(b)(3)',url:LII+'42'},{type:'rule',label:'FRAP 42(d)',url:LII+'42'}]}
       ]}
     ]},
 
   agencyReview:{ title:'Petition for Review of an Agency Order',
     subtitle:'Direct review of a federal administrative agency’s final order — a separate route into the court of appeals that does not begin in a district court.',
     sections:()=>[
-      {type:'flag', title:'The deadline is set by the agency’s statute — and is usually jurisdictional',
-        body:'Unlike an appeal from a district court, the time to petition is fixed by the <b>specific statute</b> governing that agency, not by FRAP. Identify the right statute first. Common examples: <b>Hobbs Act — 60 days</b> (28 U.S.C. § 2344); <b>immigration removal orders — 30 days</b> (8 U.S.C. § 1252(b)(1)). Miss it and the court loses jurisdiction.'},
+      {type:'flag', title:'The deadline is set by the agency’s statute — and is strictly enforced',
+        body:'Unlike an appeal from a district court, the time to petition is fixed by the <b>specific statute</b> governing that agency, not by FRAP. Identify the right statute first. Common examples: <b>Hobbs Act — 60 days</b> (28 U.S.C. § 2344); <b>immigration removal orders — 30 days</b> (8 U.S.C. § 1252(b)(1)). Many of these deadlines are treated as jurisdictional; the immigration deadline is a mandatory claim-processing rule (<i>Riley v. Bondi</i>, 2025) that the government can still enforce. Treat every one as firm.'},
       {type:'steps', icon:'&#128221;', title:'How review is invoked (FRAP 15)', items:[
         {t:'File a <b>petition for review</b> (or application for enforcement) with the clerk of the court of appeals — no separate notice of appeal is used.', cites:[{type:'rule',label:'FRAP 15(a)',url:LII+'15'}]},
         {t:'The petition must name each petitioner individually (not "et al."), name the <b>agency as respondent</b>, and specify the order(s) to be reviewed.', cites:[{type:'rule',label:'FRAP 15(a)(2)',url:LII+'15'}]},
         {t:'Serve each party admitted to the agency proceeding and file a service list; the clerk also serves the respondent.', cites:[{type:'rule',label:'FRAP 15(c)',url:LII+'15'}]}
       ]},
       {type:'deadlines', icon:'&#9203;', title:'Common deadlines (confirm your agency’s statute)', rows:[
-        {event:'Hobbs Act agencies (FCC, FERC, NRC, etc.)', when:'60 days after entry of the order', cite:{type:'rule',label:'28 U.S.C. § 2344',url:'https://www.law.cornell.edu/uscode/text/28/2344'}},
+        {event:'Hobbs Act agencies (FCC, NRC, Surface Transportation Board, etc.)', when:'60 days after entry of the order', cite:{type:'rule',label:'28 U.S.C. § 2344',url:'https://www.law.cornell.edu/uscode/text/28/2344'}},
+        {event:'FERC orders (Federal Power Act — not a Hobbs Act agency)', when:'60 days after the order on rehearing', cite:{type:'rule',label:'16 U.S.C. § 825l(b)',url:'https://www.law.cornell.edu/uscode/text/16/825l'}},
         {event:'Immigration — final order of removal', when:'30 days after the final order', cite:{type:'rule',label:'8 U.S.C. § 1252(b)(1)',url:'https://www.law.cornell.edu/uscode/text/8/1252'}},
         {event:'Agency files the record / certified list', when:'40 days after being served', cite:{type:'rule',label:'FRAP 17',url:LII+'17'}}
       ]},
@@ -1467,7 +1479,7 @@ const GUIDES = {
       {type:'circuit', topic:'admission', title:'Bar admission before you can file'},
       {type:'circuit', topic:'efiling', title:'How to log in and file'},
       {type:'tips', icon:'&#128161;', title:'Practical tips', items:[
-        'Pin down the exact review statute the moment you’re retained — the deadline lives there, not in FRAP, and it is usually jurisdictional.',
+        'Pin down the exact review statute the moment you’re retained — the deadline lives there, not in FRAP, and it is strictly enforced.',
         'Name the agency (not individual officials) as respondent, and list every petitioner individually.',
         'Docket the agency’s 40-day record deadline and any circuit docketing-statement requirement.',
         'Decide early whether to seek a stay — and move before the agency first.'
@@ -1507,7 +1519,8 @@ const GUIDES = {
       ]},
       {type:'steps', icon:'&#128221;', title:'Procedure (FRAP 9)', items:[
         {t:'The <b>district court decides release first</b> and must state its reasons in writing or on the record.', cites:[{type:'rule',label:'FRAP 9(a)',url:LII+'9'}]},
-        {t:'Seek review by motion in the court of appeals, supplying the order, the statement of reasons, and the relevant transcript.', cites:[{type:'rule',label:'FRAP 9(b)',url:LII+'9'}]},
+        {t:'Seek review by <b>motion in the court of appeals</b> if you have already filed a notice of appeal from the conviction; otherwise, file a <b>notice of appeal from the release order</b> in the district court.', cites:[{type:'rule',label:'FRAP 9(b)',url:LII+'9'}]},
+        {t:'Supply the district court’s order and statement of reasons and a <b>copy of the judgment of conviction</b>; if you challenge the factual basis, add the transcript of the release proceedings (or explain why there is none).', cites:[{type:'rule',label:'FRAP 9(a)(1)',url:LII+'9'},{type:'rule',label:'FRAP 9(b)',url:LII+'9'}]},
         {t:'The court of appeals decides expeditiously on the papers.', cites:[{type:'rule',label:'FRAP 9',url:LII+'9'}]}
       ]},
       {type:'circuit', topic:'efiling', title:'How to log in and file'}
@@ -1554,12 +1567,13 @@ const GUIDES = {
     subtitle:'Taxing costs, seeking damages for a frivolous appeal, and cost bonds.',
     sections:()=>[
       {type:'deadlines', icon:'&#9203;', title:'Bill of costs — a short clock', rows:[
-        {event:'File an itemized, verified bill of costs', when:'14 days after entry of judgment', cite:{type:'rule',label:'FRAP 39',url:LII+'39'}}
+        {event:'File and serve an itemized, verified bill of costs', when:'14 days after entry of judgment', cite:{type:'rule',label:'FRAP 39(d)(1)',url:LII+'39'}},
+        {event:'Objections to the bill of costs', when:'14 days after service of the bill, unless the court extends the time', cite:{type:'rule',label:'FRAP 39(d)(2)',url:LII+'39'}}
       ]},
       {type:'checklist', icon:'&#9989;', title:'Costs on appeal (FRAP 39)', items:[
-        {t:'Default allocation: appeal dismissed or judgment affirmed → against the appellant; judgment reversed → against the appellee; mixed result → as the court orders (otherwise each bears its own).', cites:[{type:'rule',label:'FRAP 39(a)',url:LII+'39'}]},
+        {t:'Default allocation: appeal dismissed or judgment affirmed → against the appellant; judgment reversed → against the appellee; affirmed in part, reversed in part, modified, or vacated → each party bears its own costs, unless the court orders otherwise.', cites:[{type:'rule',label:'FRAP 39(a)',url:LII+'39'}]},
         {t:'Taxable in the court of appeals: copies of briefs/appendices, the docketing fee, and fees paid there.', cites:[{type:'rule',label:'FRAP 39',url:LII+'39'}]},
-        {t:'Taxable in the district court on the mandate: preparing/transmitting the record, the transcript if needed, bond premiums, and the notice-of-appeal filing fee.', cites:[{type:'rule',label:'FRAP 39(e)',url:LII+'39'}]}
+        {t:'Taxable in the district court on the mandate: preparing/transmitting the record, the transcript if needed, bond premiums, and the notice-of-appeal filing fee.', cites:[{type:'rule',label:'FRAP 39(f)',url:LII+'39'}]}
       ]},
       {type:'flag', title:'Frivolous appeal — FRAP 38 requires a SEPARATE motion',
         body:'If the court determines an appeal is frivolous, it may award <b>just damages and single or double costs</b> to the appellee — but only after a <b>separately filed motion</b> (or notice from the court) and a reasonable opportunity to respond. A request buried in your brief does not count.'},
@@ -1579,6 +1593,7 @@ const GUIDES = {
       ]},
       {type:'deadlines', icon:'&#9203;', title:'Timing & length (merits stage)', rows:[
         {event:'File the amicus brief', when:'no later than 7 days after the supported party’s principal brief', cite:{type:'rule',label:'FRAP 29(a)(6)',url:LII+'29'}},
+        {event:'Amicus supporting neither party', when:'no later than 7 days after the appellant’s or petitioner’s principal brief', cite:{type:'rule',label:'FRAP 29(a)(6)',url:LII+'29'}},
         {event:'Length', when:'no more than half a party’s principal brief — ordinarily 6,500 words', cite:{type:'rule',label:'FRAP 29(a)(5)',url:LII+'29'}}
       ]},
       {type:'checklist', icon:'&#128196;', title:'Required content', items:[
@@ -1601,7 +1616,7 @@ const GUIDES = {
       {type:'checklist', icon:'&#128100;', title:'How argument runs', items:[
         {t:'The court sets the time; the clerk advises the parties of the date, place, and time allowed per side.', cites:[{type:'rule',label:'FRAP 34(b)',url:LII+'34'}]},
         {t:'The appellant opens and concludes; do not read at length from the briefs, record, or authorities. Cross-appeals follow Rule 28.1(b).', cites:[{type:'rule',label:'FRAP 34(c)',url:LII+'34'},{type:'rule',label:'FRAP 34(d)',url:LII+'34'}]},
-        {t:'If a party fails to appear, the court may hear the party who is present or decide on the briefs.', cites:[{type:'rule',label:'FRAP 34(e)',url:LII+'34'}]}
+        {t:'Nonappearance: if the <b>appellee</b> fails to appear, the court must hear the appellant; if the <b>appellant</b> fails to appear, the court may hear the appellee; if neither appears, the case is decided on the briefs unless the court orders otherwise.', cites:[{type:'rule',label:'FRAP 34(e)',url:LII+'34'}]}
       ]},
       {type:'tips', icon:'&#128161;', title:'Preparation tips', items:[
         'Open with your best issue and the relief you want; know the standard of review cold.',
@@ -1653,8 +1668,8 @@ const H={
 const CIRCUIT_DATA = {
   '1': {
     admission:[{type:'checklist', title:'First Circuit bar admission', items:[
-      {t:'Admission to this court’s bar is a prerequisite to filing motions, briefs, or arguing; there is no general pro hac vice.', cites:[L('1st Cir. R. 46.0',H.c1)]},
-      {t:'Fee <b>$271</b> ($221 national + a distinctive <b>$50 local admission fee</b>), paid via CM/ECF.', cites:[L('1st Cir. R. 46.0(a)',H.c1)]},
+      {t:'Admission to this court’s bar is a prerequisite to filing motions, briefs, or arguing.', cites:[L('1st Cir. R. 46.0',H.c1)]},
+      {t:'Admission fee <b>$271</b> ($221 national + a $50 local fee), paid electronically via CM/ECF; the local fee is waived for government and court-appointed counsel.', cites:[L('1st Cir. R. 46.0(a)',H.c1)]},
       {t:'File the <a href="https://www.ca1.uscourts.gov/sites/ca1/files/admission.pdf" target="_blank" rel="noopener">Application and Oath for Admission to Practice</a>; eligibility follows FRAP 46.', cites:[{type:'rule',label:'FRAP 46',url:LII+'46'}]}
     ]}],
     efiling:[{type:'steps', title:'Log in and e-file (mandatory for attorneys)', items:[
@@ -1664,7 +1679,7 @@ const CIRCUIT_DATA = {
     ]}],
     record:[{type:'steps', title:'Obtain the record', items:[
       {t:'District courts no longer transmit the full record; the electronic district-court record is available to the court and accessed by counsel via PACER.', cites:[L('1st Cir. R. 11.0',H.c1)]},
-      {t:'Order the transcript within 14 days of the notice of appeal, and file the transcript report/order form with the circuit clerk within 14 days after the appeal is docketed.', cites:[L('1st Cir. R. 10.0(b)',H.c1),{type:'rule',label:'FRAP 10(b)',url:LII+'10'}]}
+      {t:'Order the transcript within 14 days of the notice of appeal using the court’s <b>Transcript Order/Report</b> form, and file a copy in the district court. Failure to order on time can lead to dismissal for want of prosecution.', cites:[L('1st Cir. R. 10.0(b)',H.c1),{type:'rule',label:'FRAP 10(b)',url:LII+'10'}]}
     ]}],
     excerpts:[{type:'checklist', title:'Appendix and the distinctive Addendum', items:[
       {t:'Uses the FRAP 30 appendix (typically a joint appendix), prepared by the appellant.', cites:[L('1st Cir. R. 30.0',H.c1)]},
@@ -1678,7 +1693,7 @@ const CIRCUIT_DATA = {
   },
   '2': {
     admission:[{type:'checklist', title:'Second Circuit bar admission', items:[
-      {t:'Bar admission is required to file; the court has <b>no pro hac vice</b> — counsel must be fully admitted.', cites:[L('2d Cir. R. 46.1',H.c2)]},
+      {t:'Bar admission is required to file. <b>Pro hac vice</b> admission for a particular proceeding is available by written motion filed before the notice of appearance.', cites:[L('2d Cir. R. 46.1',H.c2)]},
       {t:'Admission fee <b>$232</b>, paid via pay.gov; renew every 5 years. Use the Attorney Admission Application + Oath + Sponsor’s Motion.', cites:[L('2d Cir. R. 46.1',H.c2)]}
     ]}],
     efiling:[{type:'steps', title:'Log in and e-file (mandatory for counsel)', items:[
@@ -1706,15 +1721,15 @@ const CIRCUIT_DATA = {
   },
   '3': {
     admission:[{type:'checklist', title:'Third Circuit bar admission', items:[
-      {t:'Admission required; requires an original certificate of good standing dated within 1 year. Fee <b>$261</b>. Apply via PACER or paper with a notarized oath + Sponsor’s Motion (the clerk can supply a sponsor).', cites:[L('3d Cir. L.A.R. 46',H.c3)]},
-      {t:'Pro hac vice is <b>not</b> generally available (only for court-appointed pro bono counsel).', cites:[L('3d Cir. L.A.R. 46',H.c3)]}
+      {t:'Admission required, with a certificate of good standing. Fee <b>$261</b>. Apply via PACER or paper with a notarized oath + Sponsor’s Motion (the clerk can supply a sponsor).', cites:[L('3d Cir. L.A.R. 46',H.c3)]},
+      {t:'Practice is limited to members of this court’s bar; the local rules provide no general pro hac vice admission.', cites:[L('3d Cir. L.A.R. 46',H.c3)]}
     ]}],
     efiling:[{type:'steps', title:'Log in and e-file (mandatory for attorney filers)', items:[
       {t:'CM/ECF (NextGen) <a href="https://ecf.ca3.uscourts.gov" target="_blank" rel="noopener">ecf.ca3.uscourts.gov</a>; upgraded individual PACER account.', cites:[L('3d Cir. L.A.R. 31.1',H.c3)]},
-      {t:'Paper copies still required: <b>7 hard copies</b> of each brief within 5 days of e-filing (1 if redacted); <b>4 hard copies</b> of the appendix.', cites:[L('3d Cir. L.A.R. 31.1',H.c3)]}
+      {t:'Paper copies still required: <b>seven paper copies</b> of each brief (four if proceeding in forma pauperis) and <b>four</b> of the appendix. L.A.R. 31.1 says ten, but the court’s April 29, 2013 standing order reduced the brief count to seven.', cites:[L('3d Cir. L.A.R. 31.1',H.c3)]}
     ]}],
     record:[{type:'steps', title:'File a Transcript Purchase Order in every appeal', items:[
-      {t:'A <b>Transcript Purchase Order (TPO)</b> must be filed in ALL appeals, even if no transcript is ordered — copies to the Court of Appeals and District Court, served on appellees.', cites:[L('3d Cir. L.A.R. 10.1',H.c3)]},
+      {t:'A <b>Transcript Purchase Order (TPO)</b> must be filed in ALL appeals, even if no transcript is ordered — copies to the Court of Appeals and District Court, served on appellees.', cites:[L('3d Cir. — Case Opening (court website)','https://www.ca3.uscourts.gov/case-opening-issuance-briefing-schedule')]},
       {t:'The record is generally accessed via the originating court’s electronic docket.', cites:[L('3d Cir. L.A.R. 11.1',H.c3)]}
     ]}],
     excerpts:[{type:'checklist', title:'Appendix and disclosure', items:[
@@ -1752,7 +1767,7 @@ const CIRCUIT_DATA = {
   '6': {
     admission:[{type:'checklist', title:'Sixth Circuit bar admission', items:[
       {t:'Admission required before filing or arguing. Apply via Form 6CA-14 through CM/ECF, with a notarized oath and a motion by a Sixth Circuit bar member (or a certificate of good standing if no sponsor).', cites:[L('6 Cir. R. 46',H.c6)]},
-      {t:'Fee = $221 national + <b>$50 local</b> (~$271); electronic payment only. <span class="verifyflag">Confirm current total.</span> No pro hac vice (DOJ/government counsel may appear without admission).', cites:[L('6 Cir. R. 46',H.c6)]}
+      {t:'Fee <b>$271</b> ($221 national + $50 local); electronic payment only. No pro hac vice (DOJ/government counsel may appear without admission).', cites:[L('6 Cir. R. 46',H.c6)]}
     ]}],
     efiling:[{type:'steps', title:'Log in and e-file (mandatory for counsel)', items:[
       {t:'CM/ECF <a href="https://ecf.ca6.uscourts.gov" target="_blank" rel="noopener">ecf.ca6.uscourts.gov</a>; an individual NextGen PACER account is required.', cites:[L('6 Cir. R. 25',H.c6)]},
@@ -1760,12 +1775,12 @@ const CIRCUIT_DATA = {
     ]}],
     record:[{type:'steps', title:'Obtain the record (electronic)', items:[
       {t:'The district-court record is electronic; counsel access it via PACER/CM-ECF — no separate record designation is needed.', cites:[L('6 Cir. R. 11',H.c6)]},
-      {t:'File the Transcript Order within 14 days of the notice of appeal in <b>both</b> the court of appeals and the district court, even if none is needed. Reporter fee reductions: 10% (over 45 days) / 20% (over 60 days).', cites:[L('6 Cir. R. 10',H.c6)]}
+      {t:'Within 14 days of the notice of appeal, order the transcript — or certify that none is needed — using the <b>electronic transcript order in CM/ECF</b>. Reporter fee reductions: 10% (over 45 days) / 20% (over 60 days).', cites:[L('6 Cir. R. 10',H.c6)]}
     ]}],
     excerpts:[{type:'checklist', title:'Page ID designation (usually no appendix) and disclosure', items:[
       {t:'When the record is electronic there is <b>no FRAP 30 appendix</b>; instead the principal brief includes a designation of the electronic documents referenced, using <b>Page ID #</b> ranges.', cites:[L('6 Cir. R. 30(a)',H.c6)]},
       {t:'An appendix is required only for non-electronic items, agency/BRB/Tax Court petitions, and state-habeas Rule 5 material.', cites:[L('6 Cir. R. 30(b)',H.c6)]},
-      {t:'Distinctive Corporate Disclosure (Form 6CA-1): filed <b>twice</b> (at case opening and preceding the brief’s TOC); a negative report is required.', cites:[L('6 Cir. R. 26.1',H.c6)]}
+      {t:'Distinctive Corporate Disclosure (Form 6CA-1): required of all parties and amici in civil, bankruptcy, and agency cases, and a <b>negative report is required</b>. File it with your brief or with your first motion, response, petition, or answer in the court — whichever comes first.', cites:[L('6 Cir. R. 26.1',H.c6)]}
     ]}],
     forms:[{type:'tips', title:'Sixth Circuit forms &amp; guides', items:[
       {t:'<a href="https://www.ca6.uscourts.gov/attorney/attorney-admission-application" target="_blank" rel="noopener">Attorney Admission (Form 6CA-14)</a>; <a href="https://www.ca6.uscourts.gov/forms/disclosure-corporate-affiliations" target="_blank" rel="noopener">Disclosure of Corporate Affiliations (6CA-1)</a>.'},
@@ -1774,7 +1789,7 @@ const CIRCUIT_DATA = {
   },
   '8': {
     admission:[{type:'checklist', title:'Eighth Circuit bar admission', items:[
-      {t:'Admission required. Fee <b>$261</b> (readmission $10). Apply via the fillable Admission Form or online through the CM/ECF "Utilities" tab.', cites:[L('8th Cir. R. 46A',H.c8)]}
+      {t:'Admission required. Fee <b>$261</b>. Apply via the fillable Admission Form or online through the CM/ECF "Utilities" tab.', cites:[L('8th Cir. R. 46A',H.c8)]}
     ]}],
     efiling:[{type:'steps', title:'Log in and e-file (mandatory for attorneys)', items:[
       {t:'CM/ECF (NextGen) <a href="https://ecf.ca8.uscourts.gov" target="_blank" rel="noopener">ecf.ca8.uscourts.gov</a>; each attorney needs their own upgraded PACER account.', cites:[L('8th Cir. R. 25A',H.c8)]},
@@ -1800,16 +1815,16 @@ const CIRCUIT_DATA = {
       {t:'Use <b>Form 31</b> (Application and Oath) via CM/ECF (Utilities &gt; Bar Admission).', cites:[L('9th Cir. R. 46-1',H.c9)]}
     ]}],
     efiling:[{type:'steps', title:'Log in and e-file', items:[
-      {t:'Two systems: <b>ACMS</b> (all cases opened since Oct. 1, 2023) and legacy <b>CM/ECF</b> (older cases); a PACER account is required for both. E-filing is effectively mandatory for counsel.', cites:[L('9th Cir. R. 25-5',H.c9)]},
+      {t:'Two systems: <b>ACMS</b> (all cases opened on or after Oct. 1, 2023) and legacy <b>CM/ECF</b> (older cases); a PACER account is required for both. E-filing is effectively mandatory for counsel.', cites:[L('9th Cir. R. 25-5',H.c9)]},
       {t:'Excerpts of record must be filed electronically unless the filer is exempt.', cites:[L('9th Cir. R. 30-1.3',H.c9)]}
     ]}],
     record:[{type:'steps', title:'Obtain the record', items:[
-      {t:'The record is largely the district court’s electronic record; physical exhibits stay in the district court until the mandate unless the court requests them.', cites:[L('9th Cir. R. 11-3',H.c9)]},
+      {t:'The record is largely the district court’s electronic record; physical exhibits stay in the district court until the mandate unless the court requests them.', cites:[L('9th Cir. R. 11-4.2',H.c9)]},
       {t:'Transcript ordering is governed by Circuit Rule 10-3.', cites:[L('9th Cir. R. 10-3',H.c9)]}
     ]}],
     excerpts:[{type:'checklist', title:'Excerpts of Record (not a FRAP 30 appendix)', items:[
       {t:'The Ninth Circuit uses <b>Excerpts of Record</b>, prepared by the appellant and filed <b>with the opening brief</b>.', cites:[L('9th Cir. R. 30-1',H.c9)]},
-      {t:'Format: under 300 pages = single volume cited <b>ER-[page]</b>; larger = multi-volume cited <b>[vol]-ER-[page]</b>, with Rule 30-1.4 documents in Vol. 1 and a separate Index Volume; exempt filers file 3 paper copies.', cites:[L('9th Cir. R. 30-1.4',H.c9)]},
+      {t:'Format: under 300 pages = single volume cited <b>ER-[page]</b>; larger = multi-volume cited <b>[vol]-ER-[page]</b>, with the decisions under review in Vol. 1 and a separate Index Volume. Paper copies are filed only if the Court directs.', cites:[L('9th Cir. R. 30-1.4',H.c9)]},
       {t:'Distinctive add-ons: a <b>Statement of Related Cases</b> on the brief’s last page, and corporate disclosure.', cites:[L('9th Cir. R. 28-2.6',H.c9),L('9th Cir. R. 26.1-1',H.c9)]}
     ]}],
     forms:[{type:'tips', title:'Ninth Circuit forms &amp; guides', items:[
@@ -1819,12 +1834,12 @@ const CIRCUIT_DATA = {
   },
   '10': {
     admission:[{type:'checklist', title:'Tenth Circuit bar admission', items:[
-      {t:'Admission required for all counsel who appear; no pro hac vice. Fee <b>$250</b>; admission is permanent (no renewal).', cites:[L('10th Cir. R. 46.2',H.c10)]},
+      {t:'Admission required for all counsel who appear; no pro hac vice. Fee <b>$250</b>; waived for attorneys representing the United States and for court-appointed counsel.', cites:[L('10th Cir. R. 46.2',H.c10)]},
       {t:'Apply through the ECF system using your individual NextGen PACER account.', cites:[L('10th Cir. R. 46.2',H.c10)]}
     ]}],
     efiling:[{type:'steps', title:'Log in and e-file (mandatory for counsel)', items:[
       {t:'CM/ECF (NextGen) <a href="https://ecf.ca10.uscourts.gov" target="_blank" rel="noopener">ecf.ca10.uscourts.gov</a>; an upgraded individual PACER account (no shared accounts).', cites:[L('10th Cir. R. 25.3',H.c10)]},
-      {t:'Paper copies of briefs/appendices are filed <b>only if the court orders them</b>, then within 5 business days.', cites:[L('10th Cir. R. 31.5',H.c10)]},
+      {t:'Hard copies of briefs are filed <b>only if the court orders them</b>.', cites:[L('10th Cir. R. 31.5',H.c10)]},
       {t:'Starting <b>Jan. 1, 2027</b>, filing a brief, motion, or other paper certifies that a <b>human reviewed it before filing</b> and independently verified that every cited authority exists, every quotation and citation is accurate, and each authority supports the point it is cited for. This applies whether or not AI was used; sanctions range from striking the document to dismissal.', cites:[L('10th Cir. R. 46.5(B)–(C)',H.c10)]}
     ]}],
     record:[{type:'steps', title:'Prepare an appendix in lieu of the record', items:[
@@ -1848,7 +1863,7 @@ const CIRCUIT_DATA = {
     ]}],
     efiling:[{type:'steps', title:'Log in and e-file (mandatory for counsel)', items:[
       {t:'CM/ECF (NextGen) with an individual PACER account + Eleventh Circuit e-filing registration.', cites:[L('11th Cir. R. 25-3(a)',H.c11)]},
-      {t:'No paper copies at filing; after briefing closes the clerk directs paper copies of briefs/appendix within 7 days.', cites:[L('11th Cir. R. 31-3',H.c11),L('11th Cir. R. 30-1(d)',H.c11)]}
+      {t:'No paper copies at filing; after briefing closes the clerk directs each party to send <b>two paper copies</b> of its briefs and appendix within seven days (three more of the briefs if the case is set for oral argument).', cites:[L('11th Cir. R. 31-3',H.c11),L('11th Cir. R. 30-1(d)',H.c11)]}
     ]}],
     record:[{type:'steps', title:'Obtain the record', items:[
       {t:'The record stays in the district court; the Eleventh Circuit works from the electronic record — the appellant need not assemble it, but must file an appendix.', cites:[L('11th Cir. R. 30-1',H.c11)]},
@@ -1863,7 +1878,7 @@ const CIRCUIT_DATA = {
         cites:[L('11th Cir. R. 26.1-1',H.c11),L('11th Cir. R. 26.1-2',H.c11)]}
     ],
     forms:[{type:'tips', title:'Eleventh Circuit forms &amp; guides', items:[
-      {t:'<a href="https://www.ca11.uscourts.gov/sites/default/files/courtdocs/clk/CIP%20Form.JUN26.pdf" target="_blank" rel="noopener">CIP form (counsel)</a>; <a href="https://www.ca11.uscourts.gov/sites/default/files/courtdocs/clk/Appendix%20Instructions%20and%20Checklists.APR25.pdf" target="_blank" rel="noopener">Appendix Instructions &amp; Checklists</a>.'},
+      {t:'<a href="https://www.ca11.uscourts.gov/forms-information" target="_blank" rel="noopener">CIP form (counsel) — on the Forms page</a>; <a href="https://www.ca11.uscourts.gov/sites/default/files/courtdocs/clk/Appendix%20Instructions%20and%20Checklists.APR25.pdf" target="_blank" rel="noopener">Appendix Instructions &amp; Checklists</a>.'},
       {t:'<a href="https://www.ca11.uscourts.gov/rules-procedures" target="_blank" rel="noopener">FRAP, 11th Cir. Rules, and IOPs</a>; <a href="https://www.ca11.uscourts.gov/forms-information" target="_blank" rel="noopener">Forms &amp; information</a>.'}
     ]}]
   },
@@ -1873,7 +1888,7 @@ const CIRCUIT_DATA = {
     ]}],
     efiling:[{type:'steps', title:'Log in and e-file', items:[
       {t:'CM/ECF <a href="https://ecf.cafc.uscourts.gov" target="_blank" rel="noopener">ecf.cafc.uscourts.gov</a>; login uses PACER credentials; effectively mandatory for counsel.', cites:[L('Fed. Cir. R. 25',H.cF)]},
-      {t:'Documents must be PDF, text-searchable, and "flattened" (no form fields), max 60 MB. Six paper copies of the appendix are filed with the clerk.', cites:[L('Fed. Cir. R. 25(c)',H.cF)]}
+      {t:'Documents must be text-searchable PDF. Do not send paper copies unless the rule or the court calls for them: <b>six paper copies</b> of each brief and appendix are due within five business days after the court issues its notice requesting paper copies.', cites:[L('Fed. Cir. R. 25(c)',H.cF)]}
     ]}],
     record:[{type:'steps', title:'Record varies by the tribunal appealed from', items:[
       {t:'The court hears appeals from district courts, the CIT, the Court of Federal Claims, PTAB/TTAB, the MSPB, the CAVC, and agencies — record procedures vary by source.', cites:[L('Fed. Cir. R. 10',H.cF)]},
@@ -1916,8 +1931,7 @@ const CIRCUIT_DATA = {
   'DC': {
     admission:[{type:'checklist', title:'D.C. Circuit bar admission', items:[
       {t:'Admission requires good standing in the bar of a state’s highest court or another federal court; the certificate of good standing must be issued within 60 days of filing.', cites:[L('D.C. Cir. R. 46','https://www.cadc.uscourts.gov/circuit-rules-procedures')]},
-      {t:'Submit the Application for Admission via CM/ECF after PACER registration. Fee <b>$271</b> ($221 + $50 local); waived for U.S.-employed attorneys and former court clerks/staff attorneys.', cites:[L('D.C. Cir. R. 46','https://www.cadc.uscourts.gov/court-fees')]},
-      {t:'Pro hac vice uses a "Statement of Sponsor" (a sponsor is required).', cites:[L('D.C. Cir. R. 46','https://www.cadc.uscourts.gov/forms-title')]}
+      {t:'Submit the Application for Admission via CM/ECF after PACER registration. Fee <b>$271</b> ($221 + $50 local); waived for U.S.-employed attorneys and former court clerks/staff attorneys.', cites:[L('D.C. Cir. R. 46','https://www.cadc.uscourts.gov/court-fees')]}
     ]}],
     efiling:[{type:'steps', title:'Log in and e-file (mandatory for counsel)', items:[
       {t:'CM/ECF <a href="https://ecf.cadc.uscourts.gov" target="_blank" rel="noopener">ecf.cadc.uscourts.gov</a>; a PACER account is required to register as a filer and to view dockets.', cites:[L('D.C. Cir. R. 25','https://www.cadc.uscourts.gov/circuit-rules-procedures')]}
@@ -1935,7 +1949,7 @@ const CIRCUIT_DATA = {
         cites:[L('D.C. Cir. R. 28(a)(1)','https://www.cadc.uscourts.gov/circuit-rules-procedures')]}
     ],
     forms:[{type:'tips', title:'D.C. Circuit forms &amp; guides', items:[
-      {t:'<a href="https://www.cadc.uscourts.gov/circuit-rules-procedures" target="_blank" rel="noopener">Circuit Rules (FRAP + local)</a>; <a href="https://www.cadc.uscourts.gov/circuit-rules-procedures" target="_blank" rel="noopener">Handbook of Practice and Internal Procedures</a>.'},
+      {t:'<a href="https://www.cadc.uscourts.gov/circuit-rules-procedures" target="_blank" rel="noopener">Circuit Rules (FRAP + local)</a>; <a href="https://www.cadc.uscourts.gov/rules-procedures" target="_blank" rel="noopener">Handbook of Practice and Internal Procedures (Rules &amp; Procedures page)</a>.'},
       {t:'<a href="https://www.cadc.uscourts.gov/sites/cadc/files/atty-Brief%20Compliance%20Checklist.pdf" target="_blank" rel="noopener">Brief Compliance Checklist</a>; <a href="https://www.cadc.uscourts.gov/forms-title" target="_blank" rel="noopener">Forms by title</a>.'}
     ]}]
   },
@@ -1945,18 +1959,18 @@ const CIRCUIT_DATA = {
         {t:'You must be admitted to the Fifth Circuit bar to file — the court does <b>not</b> use case-by-case pro hac vice for filing counsel.', cites:[L('5th Cir. R. 46'),L('5th Cir. R. 46.1')]},
         {t:'Eligibility: in good standing before the U.S. Supreme Court, a state high court, another U.S. court of appeals, or a U.S. district court, and of good moral and professional character; a certificate of good standing is required.', cites:[L('5th Cir. R. 46')]},
         {t:'File the <a href="https://www.ca5.uscourts.gov/docs/default-source/forms/application-and-oath-for-new-admissions.pdf" target="_blank" rel="noopener">Application and Oath for Admission</a> and pay the <b>$271</b> fee ($221 national + $50 local) via Pay.gov through NextGen.', cites:[L('5th Cir. R. 46')]},
-        {t:'Fee waived for CJA/appointed counsel, federal-government attorneys, current Fifth Circuit law clerks, and certain military attorneys; R. 46.1 also waives it for newly admitted LA/MS/TX lawyers and JAG officers on initial extended active duty.', cites:[L('5th Cir. R. 46.1')]},
-        {t:'Membership must be renewed every five years; the renewal fee is <b>$50</b>.', cites:[L('5th Cir. R. 46')]}
+        {t:'Fee waived for CJA/appointed counsel, federal-government attorneys, current Fifth Circuit law clerks, and certain military attorneys; R. 46.1 also waives it for new law graduates licensed in Louisiana, Mississippi, or Texas who are on orders for extended active duty in the Judge Advocate General’s Corps.', cites:[L('5th Cir. R. 46.1')]},
+        {t:'Membership must be renewed every five years; the renewal fee is <b>$50</b>, paid electronically.', cites:[L('5th Cir. R. 46')]}
       ]}
     ],
     efiling:[
       {type:'steps', title:'Log in and e-file (CM/ECF is mandatory for counsel)', items:[
         {t:'Obtain your own individual upgraded (NextGen) <a href="https://pacer.psc.uscourts.gov/pscof/regWizard.jsf" target="_blank" rel="noopener">PACER account</a> — shared accounts are not permitted.', cites:[L('5th Cir. R. 25')]},
         {t:'Be admitted to the Fifth Circuit bar (see above), then request e-filing privileges to the Fifth Circuit through PACER.', cites:[L('5th Cir. R. 25.2.3')]},
-        {t:'Log in at <a href="https://ecf.ca5.uscourts.gov" target="_blank" rel="noopener">ecf.ca5.uscourts.gov</a> (NextGen CM/ECF) and file documents in PDF; briefs and record excerpts must each be a single PDF.', cites:[L('5th Cir. R. 25.2.3')]}
+        {t:'Log in at <a href="https://ecf.ca5.uscourts.gov" target="_blank" rel="noopener">ecf.ca5.uscourts.gov</a> (NextGen CM/ECF) and file briefs, motions, and petitions for rehearing in <b>PDF text format (not scanned)</b>; paper is filed only when the clerk directs.', cites:[L('5th Cir. R. 25.2.1')]}
       ]},
       {type:'note', title:'Paper copies still required after e-filing',
-        body:'After the clerk issues electronic notification, the court still requires paper copies of briefs and record excerpts, and they must be <b>identical</b> to the electronic version. <span class="verifyflag">Current copy count is set by general docket order — confirm before filing.</span>',
+        body:'After the clerk issues electronic notification, the court still requires paper copies of briefs and record excerpts, and they must be <b>identical</b> to the electronic version. The local rules call for <b>seven paper copies</b> of each brief (5th Cir. R. 31.1) and <b>four</b> of the record excerpts (5th Cir. R. 30.1.2); file them when the clerk directs.',
         cites:[L('5th Cir. R. 31.1', 'https://www.ca5.uscourts.gov/rules-procedures')]}
     ],
     record:[
@@ -1983,7 +1997,7 @@ const CIRCUIT_DATA = {
         {t:'A certificate of service.', cites:[{type:'rule',label:'FRAP 25(d)',url:LII+'25'}]}
       ]},
       {type:'note', title:'Tabs, optional materials, and copies',
-        body:'Each tabbed section must be separated — physical tabs on paper copies, or a separator page bearing the tab number electronically. Optional materials are capped at <b>40 pages</b>. Four paper copies plus the electronic copy are contemplated by the rule. <span class="verifyflag">Confirm the current paper-copy count by general docket order.</span> See the <a href="https://www.ca5.uscourts.gov/docs/default-source/forms-and-documents---clerks-office/rules/brchecklist.pdf" target="_blank" rel="noopener">Brief &amp; Record-Excerpts Checklist</a>.',
+        body:'Each tabbed section must be separated — physical tabs on paper copies, or a separator page bearing the tab number electronically. Optional materials are capped at <b>40 pages</b>. The rule calls for four paper copies plus the electronic copy. See the <a href="https://www.ca5.uscourts.gov/docs/default-source/forms-and-documents---clerks-office/rules/brchecklist.pdf" target="_blank" rel="noopener">Brief &amp; Record-Excerpts Checklist</a>.',
         cites:[L('5th Cir. R. 30.1')]}
     ],
     forms:[
@@ -2185,36 +2199,36 @@ const TEMPLATES = {
       P('No. [______]',{align:'center'}),
       P('IN THE UNITED STATES COURT OF APPEALS',{align:'center'}),
       P('FOR THE '+(c.name?c.name.toUpperCase():'[____] CIRCUIT'),{align:'center',spaceAfter:240}),
-      P('JORDAN AVERY,',{align:'center'}), P('Plaintiff-Appellant,',{align:'center'}),
+      P('[APPELLANT NAME],',{align:'center'}), P('Plaintiff-Appellant,',{align:'center'}),
       P('v.',{align:'center'}),
-      P('MERIDIAN FREIGHT SYSTEMS, INC.,',{align:'center'}), P('Defendant-Appellee.',{align:'center',spaceAfter:240}),
+      P('[APPELLEE NAME],',{align:'center'}), P('Defendant-Appellee.',{align:'center',spaceAfter:240}),
       P('On Appeal from the United States District Court',{align:'center'}),
       P('for the [District], No. [____] (Hon. [Judge])',{align:'center',spaceAfter:240}),
       P('BRIEF OF PLAINTIFF-APPELLANT',{style:'title'}),
       P('[Attorney] · [Firm] · [Address] · [Phone] · [Email] — Counsel for Plaintiff-Appellant',{align:'center',spaceAfter:240}),
       P('CORPORATE DISCLOSURE STATEMENT',{style:'h1'}),
-      P('Plaintiff-Appellant Jordan Avery is an individual and has no parent corporation and no publicly held stock. Fed. R. App. P. 26.1.',{spaceAfter:120}),
+      P('[If the party is a nongovernmental corporation: identify any parent corporation and any publicly held corporation owning 10% or more of its stock, or state that there is none. Fed. R. App. P. 26.1.]',{spaceAfter:120}),
       P('TABLE OF CONTENTS',{style:'h1'}),
       P('Jurisdictional Statement … 1 · Statement of the Issues … 1 · Statement of the Case … 2 · Summary of the Argument … 4 · Argument … 5 · Conclusion … 10 · Certificates … 11',{spaceAfter:120}),
       P('TABLE OF AUTHORITIES',{style:'h1'}),
-      P('Anderson v. Liberty Lobby, Inc., 477 U.S. 242 (1986) … 5, 6',{}),
-      P('Celotex Corp. v. Catrett, 477 U.S. 317 (1986) … 6',{}),
-      P('28 U.S.C. § 1291 … 1 · 28 U.S.C. § 1332 … 1 · Fed. R. Civ. P. 56 … 5',{spaceAfter:120}),
+      P('[Cases, alphabetically, with page references]',{}),
+      P('[Statutes and rules, with page references]',{}),
+      P('[Other authorities, with page references]',{spaceAfter:120}),
       P('JURISDICTIONAL STATEMENT',{style:'h1'}),
-      P('The district court had subject-matter jurisdiction under 28 U.S.C. § 1332. It entered a final judgment disposing of all claims on [date]. Plaintiff-Appellant timely filed a notice of appeal on [date], within 30 days of entry. Fed. R. App. P. 4(a)(1)(A). This Court has jurisdiction under 28 U.S.C. § 1291.',{spaceAfter:120}),
+      P('The district court had subject-matter jurisdiction under [statute]. It entered a final judgment disposing of all claims on [date]. Plaintiff-Appellant timely filed a notice of appeal on [date], within 30 days of entry. Fed. R. App. P. 4(a)(1)(A). This Court has jurisdiction under 28 U.S.C. § 1291.',{spaceAfter:120}),
       P('STATEMENT OF THE ISSUES',{style:'h1'}),
-      P('Whether the district court erred in granting summary judgment where the record, viewed in the light most favorable to the nonmovant, presents a genuine dispute of material fact as to [element].',{spaceAfter:120}),
+      P('[State each issue presented for review, one per numbered paragraph.]',{spaceAfter:120}),
       P('STATEMENT OF THE CASE',{style:'h1'}),
-      P('This case arises from [brief statement of facts]. Appellant brought a claim for [claim]. After discovery, the district court granted appellee’s motion for summary judgment, holding that [holding]. Appellant timely appealed. Bracketed placeholders mark where your facts and record citations go.',{spaceAfter:120}),
+      P('[Set out the facts relevant to the issues, the procedural history, and the rulings presented for review, each with record references. Fed. R. App. P. 28(a)(6).]',{spaceAfter:120}),
       P('SUMMARY OF THE ARGUMENT',{style:'h1'}),
-      P('Summary judgment was improper. Viewing the evidence in the light most favorable to appellant, a reasonable jury could find [fact] in appellant’s favor. The district court instead weighed the evidence and resolved a genuine factual dispute — a task reserved for the factfinder. Because material facts are genuinely disputed, the judgment should be reversed and the case remanded for trial.',{spaceAfter:120}),
+      P('[A succinct, clear, and accurate statement of the arguments made in the body of the brief — not a repetition of the argument headings. Fed. R. App. P. 28(a)(7).]',{spaceAfter:120}),
       P('ARGUMENT',{style:'h1'}),
       P('I. Standard of Review.',{bold:true}),
-      P('This Court reviews a grant of summary judgment de novo, applying the same standard as the district court. Summary judgment is proper only if there is no genuine dispute of material fact and the movant is entitled to judgment as a matter of law. Fed. R. Civ. P. 56(a); Anderson v. Liberty Lobby, Inc., 477 U.S. 242, 247–48 (1986).',{spaceAfter:120}),
-      P('II. A Genuine Dispute of Material Fact Precludes Summary Judgment.',{bold:true}),
-      P('The court must view the record in the light most favorable to the nonmoving party and may not weigh the evidence or make credibility determinations. Anderson, 477 U.S. at 255. Here, [describe the specific evidence] would permit a reasonable jury to find for appellant on [element]. [Explain the dispute and cite the record.] Because that dispute is both genuine and material, summary judgment was error. See Celotex Corp. v. Catrett, 477 U.S. 317, 322–23 (1986).',{spaceAfter:120}),
+      P('[State the standard of review for each issue, with supporting authority. Fed. R. App. P. 28(a)(8)(B).]',{spaceAfter:120}),
+      P('II. [First Argument Heading].',{bold:true}),
+      P('[Your contentions and the reasons for them, with citations to the authorities and parts of the record on which you rely. Fed. R. App. P. 28(a)(8)(A). Add a heading for each additional argument.]',{spaceAfter:120}),
       P('CONCLUSION',{style:'h1'}),
-      P('For these reasons, appellant respectfully requests that the Court reverse the judgment and remand for trial.',{spaceAfter:240}),
+      P('For these reasons, appellant respectfully requests that the Court [state the precise relief sought].',{spaceAfter:240}),
       P('Respectfully submitted,',{}), P('/s/ [Attorney]',{}), P('Counsel for Plaintiff-Appellant',{spaceAfter:120}),
       P('CERTIFICATE OF COMPLIANCE',{style:'h1'}),
       P('This brief complies with the type-volume limit of Fed. R. App. P. 32(a)(7)(B) because it contains [____] words, and with the typeface and type-style requirements of Rule 32(a)(5)–(6) because it is set in 14-point Times New Roman. /s/ [Attorney]',{spaceAfter:120}),
@@ -2230,22 +2244,22 @@ const TEMPLATES = {
       P('No. [______]',{align:'center'}),
       P('IN THE UNITED STATES COURT OF APPEALS',{align:'center'}),
       P('FOR THE '+(c.name?c.name.toUpperCase():'[____] CIRCUIT'),{align:'center',spaceAfter:240}),
-      P('JORDAN AVERY,',{align:'center'}), P('Plaintiff-Appellant,',{align:'center'}),
+      P('[APPELLANT NAME],',{align:'center'}), P('Plaintiff-Appellant,',{align:'center'}),
       P('v.',{align:'center'}),
-      P('MERIDIAN FREIGHT SYSTEMS, INC.,',{align:'center'}), P('Defendant-Appellee.',{align:'center',spaceAfter:240}),
+      P('[APPELLEE NAME],',{align:'center'}), P('Defendant-Appellee.',{align:'center',spaceAfter:240}),
       P('BRIEF OF DEFENDANT-APPELLEE',{style:'title'}),
       P('[Attorney] · [Firm] · [Address] · [Phone] · [Email] — Counsel for Defendant-Appellee',{align:'center',spaceAfter:240}),
       P('CORPORATE DISCLOSURE STATEMENT',{style:'h1'}),
-      P('Defendant-Appellee Meridian Freight Systems, Inc. states that it has no parent corporation and that no publicly held corporation owns 10% or more of its stock. Fed. R. App. P. 26.1.',{spaceAfter:120}),
+      P('[If the party is a nongovernmental corporation: identify any parent corporation and any publicly held corporation owning 10% or more of its stock, or state that there is none. Fed. R. App. P. 26.1.]',{spaceAfter:120}),
       P('COUNTER-STATEMENT OF THE ISSUES',{style:'h1'}),
-      P('1. Whether the appeal should be dismissed because the notice of appeal was untimely. 2. Whether, in any event, summary judgment was proper because the record shows no genuine dispute of material fact.',{spaceAfter:120}),
+      P('[Only if dissatisfied with the appellant’s statement: restate each issue, including any threshold issue such as appellate jurisdiction or timeliness.]',{spaceAfter:120}),
       P('SUMMARY OF THE ARGUMENT',{style:'h1'}),
-      P('The judgment should be affirmed — or the appeal dismissed. First, the notice of appeal was untimely, which deprives this Court of jurisdiction. Second, on the merits, the district court correctly granted summary judgment because appellant offered only conclusory assertions and identified no genuine dispute of material fact.',{spaceAfter:120}),
+      P('[A succinct statement of why the judgment should be affirmed (or the appeal dismissed), tracking the arguments below.]',{spaceAfter:120}),
       P('ARGUMENT',{style:'h1'}),
-      P('I. The Appeal Should Be Dismissed as Untimely.',{bold:true}),
-      P('The notice of appeal was filed [____] days after entry of judgment — beyond the 30-day limit of Fed. R. App. P. 4(a)(1)(A). That limit is mandatory and jurisdictional, and the Court may not create equitable exceptions to it. Bowles v. Russell, 551 U.S. 205, 214 (2007). The appeal should be dismissed for lack of jurisdiction.',{spaceAfter:120}),
-      P('II. In Any Event, Summary Judgment Was Proper.',{bold:true}),
-      P('Reviewed de novo, the record contains no genuine dispute of material fact. Appellant relied on conclusory assertions unsupported by admissible evidence, which cannot defeat summary judgment. Anderson v. Liberty Lobby, Inc., 477 U.S. 242, 249–50 (1986). The district court correctly entered judgment as a matter of law.',{spaceAfter:120}),
+      P('I. [Threshold Argument, if any — e.g., the appeal is untimely or the order is not appealable].',{bold:true}),
+      P('[Explain the threshold defect with record references and authority. For an untimely civil notice of appeal, see Fed. R. App. P. 4(a) and Bowles v. Russell, 551 U.S. 205 (2007).]',{spaceAfter:120}),
+      P('II. [Merits Argument Heading].',{bold:true}),
+      P('[State the standard of review if you disagree with the appellant’s, then your contentions and the reasons for them, with citations to authority and the record.]',{spaceAfter:120}),
       P('CONCLUSION',{style:'h1'}),
       P('For these reasons, appellee respectfully requests that the Court dismiss the appeal or affirm the judgment.',{spaceAfter:240}),
       P('Respectfully submitted,',{}), P('/s/ [Attorney]',{}), P('Counsel for Defendant-Appellee',{spaceAfter:120}),
@@ -2263,7 +2277,7 @@ const TEMPLATES = {
       P('No. [______]',{align:'center'}),
       P('IN THE UNITED STATES COURT OF APPEALS',{align:'center'}),
       P('FOR THE '+(c.name?c.name.toUpperCase():'[____] CIRCUIT'),{align:'center',spaceAfter:240}),
-      P('JORDAN AVERY, Appellant, v. MERIDIAN FREIGHT SYSTEMS, INC., Appellee.',{align:'center',spaceAfter:240}),
+      P('[APPELLANT NAME], Appellant, v. [APPELLEE NAME], Appellee.',{align:'center',spaceAfter:240}),
       P('PETITION FOR PANEL REHEARING',{style:'title'}),
       P('INTRODUCTION AND RULE 40 STATEMENT',{style:'h1'}),
       P('Appellant respectfully petitions for panel rehearing under Fed. R. App. P. 40. The panel’s opinion of [date] overlooked a controlling fact in the record and misapprehended a point of law that, if considered, would change the result. Counsel raises these points not to reargue matters the panel already considered, but to identify what was overlooked or misapprehended, as Rule 40 requires.',{spaceAfter:120}),
@@ -2287,7 +2301,7 @@ const TEMPLATES = {
       P('No. [______]',{align:'center'}),
       P('IN THE UNITED STATES COURT OF APPEALS',{align:'center'}),
       P('FOR THE '+(c.name?c.name.toUpperCase():'[____] CIRCUIT'),{align:'center',spaceAfter:240}),
-      P('IN RE JORDAN AVERY, Petitioner.',{align:'center',spaceAfter:240}),
+      P('IN RE [PETITIONER NAME], Petitioner.',{align:'center',spaceAfter:240}),
       P('PETITION FOR A WRIT OF MANDAMUS',{style:'title'}),
       P('RELIEF SOUGHT',{style:'h1'}),
       P('Petitioner respectfully requests that this Court issue a writ of mandamus directing the district court to [vacate its order of (date) / take (action)].',{spaceAfter:120}),
@@ -2757,9 +2771,12 @@ body.gate-open{overflow:hidden}
 
 </main>
 
-<footer class="foot"><div class="wrap">
-  <span>Appellate Navigator. This app is in the testing phase, and we need your help to improve. If you find an error or have a suggestion, please click here: </span>
+<div class="wrap" style="text-align:center;font-size:.9rem;color:#555;padding:14px 0 2px;">
+  <span>Appellate Navigator is in the testing phase, and we need your help to improve. If you find an error or have a suggestion, please click here: </span>
   <button type="button" class="nav-trouble-btn" onclick="openNavTrouble()">Trouble?</button>
+</div>
+<footer class="foot"><div class="wrap">
+  <span>&copy; 2026 MyAppealCoach &middot; <a href="https://app.myappealcoach.com/terms" target="_blank" rel="noopener">Terms of Use</a> &middot; <a href="https://app.myappealcoach.com/privacy" target="_blank" rel="noopener">Privacy Policy</a></span>
 </div></footer>
 
 <style>
@@ -3436,9 +3453,9 @@ const CASE_HEINRICH={type:'case', label:'City of El Paso v. Heinrich, 284 S.W.3d
 /* Texas courts have statewide uniform rules; no per-court circuit sections in v1. */
 function GVch(ch,n){ return {type:'local', label:"Tex. Gov't Code "+n, url:CAP+'GV/htm/GV.'+ch+'.htm'}; }
 function CCPch(ch,n){ return {type:'local', label:'Tex. Code Crim. Proc. '+n, url:CAP+'CR/htm/CR.'+ch+'.htm'}; }
-const LR114={type:'local', label:'First & Fourteenth Ct. App. Local Rule 1', url:'https://www.txcourts.gov/14thcoa/'};
-const TX_1_14_NOTE='The First and Fourteenth Courts of Appeals are the only two Texas courts that share a single district — the same Houston-area counties. You do not pick between them; an <b>intake clerk</b> assigns each incoming appeal on an <b>alternating basis</b> under the courts’ <b>Local Rule 1</b>, so which court hears it is essentially the rotation of the docket (historically it was a random draw).<br><br><b>Related and successive matters stay together.</b> If a related appeal or original proceeding was already filed in one of the two courts — a later appeal from the same trial-court case, a remand, or a severed case — the clerk routes the new matter to that same court (Local Rule 1.3(b)).<br><br><b>Docket-equalization transfers.</b> Separately, the Supreme Court of Texas may transfer appeals among the geographic courts to balance dockets (§ 73.001); the court that receives a transferred case must apply the <b>precedent of the transferor court</b> (TRAP 41.3).';
-const TX_1_14_CITES=[GVch('22','§ 22.201'),LR114,GVch('73','§ 73.001'),T('41.3')];
+const LR114={type:'local', label:'First & Fourteenth Ct. App. Local Rule 1', url:'https://txcourts.gov/14thcoa/practice-before-the-court/local-rules/local-rule-1/'};
+const TX_1_14_NOTE='The First and Fourteenth Courts of Appeals are the only two Texas courts that share a single district — the same Houston-area counties. You do not pick between them. For an <b>appeal</b>, the <b>trial-court clerk draws at random</b> when the notice of appeal is filed and assigns the case to the court drawn (Gov’t Code § 22.202(h)). An <b>original proceeding</b> (such as mandamus) is assigned by the courts’ intake clerk on an <b>alternating basis</b> under <b>Local Rule 1</b>.<br><br><b>Related matters stay together.</b> Your notice of appeal — or, in an original proceeding, a notice filed with the petition — must say whether a related appeal or original proceeding (one arising from the same underlying case, including after a remand) was previously filed in either court; if so, the new matter goes to that same court (Local Rules 1.3 and 1.4).<br><br><b>Docket-equalization transfers.</b> Separately, the Supreme Court of Texas may transfer appeals among the geographic courts to balance dockets (§ 73.001); the court that receives a transferred case must apply the <b>precedent of the transferor court</b> (TRAP 41.3).';
+const TX_1_14_CITES=[GVch('22','§ 22.201'),GVch('22','§ 22.202(h)'),LR114,GVch('73','§ 73.001'),T('41.3')];
 const JURISDICTION = {
   '15':{
     title:'Is your appeal within the Fifteenth Court’s jurisdiction?',
@@ -3455,23 +3472,29 @@ const JURISDICTION = {
     criminal:'The Fifteenth Court has no criminal jurisdiction — a criminal appeal goes to your geographic Court of Appeals, then the Court of Criminal Appeals.',
     cites:[GVch('22','§ 22.220(d)'),GVch('25A','§ 25A.007'),GVch('73','§ 73.001')]
   },
-  '1':{ infoOnly:true, title:'How the First and Fourteenth Courts share Houston', intro:'You do not choose between the First and Fourteenth Courts of Appeals — they cover the identical district, and the clerk assigns your appeal for you.', noteTitle:'How Houston appeals are allocated', note:TX_1_14_NOTE, cites:TX_1_14_CITES },
-  '14':{ infoOnly:true, title:'How the First and Fourteenth Courts share Houston', intro:'You do not choose between the Fourteenth and First Courts of Appeals — they cover the identical district, and the clerk assigns your appeal for you.', noteTitle:'How Houston appeals are allocated', note:TX_1_14_NOTE, cites:TX_1_14_CITES }
+  '1':{ infoOnly:true, title:'How the First and Fourteenth Courts share Houston', intro:'You do not choose between the First and Fourteenth Courts of Appeals — they cover the identical district, and the case is assigned for you.', noteTitle:'How Houston appeals are allocated', note:TX_1_14_NOTE, cites:TX_1_14_CITES },
+  '14':{ infoOnly:true, title:'How the First and Fourteenth Courts share Houston', intro:'You do not choose between the Fourteenth and First Courts of Appeals — they cover the identical district, and the case is assigned for you.', noteTitle:'How Houston appeals are allocated', note:TX_1_14_NOTE, cites:TX_1_14_CITES }
 };
 const CIRCUIT_DATA = {};
 
 /* Shared section builders */
-function txRecord(){ return [
+function txRecord(crim){ return [
   {type:'steps', icon:'&#128220;', title:'Get the appellate record', items:[
     {t:'The record has two parts: the <b>clerk’s record</b> (the trial-court file) and the <b>reporter’s record</b> (the transcription of proceedings and exhibits).', cites:[T('34.5'),T('34.6')]},
     {t:'<b>Request the reporter’s record in writing</b> from the court reporter at or before the deadline to perfect the appeal, designating the exhibits and portions of the proceedings, and file a copy of the request with the trial-court clerk; pay or arrange to pay.', cites:[T('34.6(b)')]},
     {t:'A <b>partial</b> reporter’s record must include a statement of the points or issues to be presented — the appeal is then limited to those points.', cites:[T('34.6(c)')]},
-    {t:'The clerk’s record is prepared by the trial-court clerk; the appellant pays unless indigent.', cites:[T('34.5')]}
+    {t:'The clerk’s record is prepared by the trial-court clerk; the appellant pays unless indigent. To add items beyond the standard contents, file a written designation that <b>specifically describes</b> each item before the record is prepared — a general request for “all papers” is disregarded.', cites:[T('34.5(a)'),T('34.5(b)')]},
+    {t:'Filing the record is the clerk’s and reporter’s job once you have filed the notice, requested the record, and paid or arranged to pay. If it is late, the clerk or reporter asks for the extension — and the court must accept a late record when the delay is not the appellant’s fault.', cites:[T('35.3')]}
   ]},
-  {type:'deadlines', icon:'&#9203;', title:'When the record is due', rows:[
+  {type:'deadlines', icon:'&#9203;', title:'When the record is due', rows: crim ? [
+    {event:'No motion for new trial filed', when:'60 days after the sentence is imposed or suspended in open court (or the appealable order is signed)', cite:T('35.2(a)')},
+    {event:'Timely motion for new trial filed and denied', when:'120 days after the sentence is imposed or suspended in open court', cite:T('35.2(b)')},
+    {event:'Motion for new trial granted', when:'60 days after the order granting it is signed', cite:T('35.2(c)')}
+  ] : [
     {event:'Record filed in the court of appeals', when:'60 days after the judgment is signed', cite:T('35.1')},
     {event:'If a motion for new trial / to modify / to reinstate / request for findings was timely filed', when:'120 days after the judgment is signed', cite:T('35.1')},
-    {event:'Accelerated appeals', when:'10 days after the notice of appeal is filed', cite:T('35.1(b)')}
+    {event:'Accelerated appeals', when:'10 days after the notice of appeal is filed', cite:T('35.1(b)')},
+    {event:'Restricted appeals', when:'30 days after the notice of appeal is filed', cite:T('35.1(c)')}
   ]}
 ]; }
 function txBriefs(){ return [
@@ -3492,17 +3515,20 @@ function txBriefs(){ return [
     body:'The appellee’s brief follows the same form but need not repeat the statement of the case, issues, or facts unless dissatisfied with the appellant’s version; it may raise cross-points. A reply brief may respond to the appellee’s brief.',
     cites:[T('38.2'),T('38.3')]},
   {type:'deadlines', icon:'&#9203;', title:'Briefing schedule', rows:[
-    {event:'Appellant’s brief', when:'30 days after the record is filed', cite:T('38.6(a)')},
-    {event:'Appellee’s brief', when:'30 days after the appellant’s brief is filed', cite:T('38.6(b)')},
-    {event:'Reply brief', when:'20 days after the appellee’s brief is filed', cite:T('38.6(c)')}
+    {event:'Appellant’s brief', when:'30 days (20 in an accelerated appeal) after the later of the clerk’s record or the reporter’s record is filed', cite:T('38.6(a)')},
+    {event:'Appellee’s brief', when:'30 days (20 in an accelerated appeal) after the appellant’s brief is filed', cite:T('38.6(b)')},
+    {event:'Reply brief', when:'20 days after the appellee’s brief is filed', cite:T('38.6(c)')},
+    {event:'Extension', when:'by motion complying with Rule 10.5(b), filed before or after the brief is due', cite:T('38.6(d)')}
   ]},
   {type:'wordlimits', icon:'&#128207;', title:'Length limits — computer-generated (TRAP 9.4(i))', rows:[
     {doc:'Court of appeals brief / response', words:'15,000 words', pages:'50 pages', cite:T('9.4(i)(2)')},
     {doc:'Court of appeals reply brief', words:'7,500 words', pages:'25 pages', cite:T('9.4(i)(2)')},
     {doc:'Aggregate per party (civil case)', words:'27,000 words', pages:'90 pages', cite:T('9.4(i)(2)')},
-    {doc:'Petition for review / PDR (or response)', words:'4,500 words', pages:'15 pages', cite:T('9.4(i)(2)')},
+    {doc:'Petition for review or response (Supreme Court)', words:'6,500 words', pages:'20 pages', cite:T('9.4(i)(2)(D)')},
+    {doc:'Petition for discretionary review (Court of Criminal Appeals)', words:'4,500 words', pages:'15 pages', cite:T('9.4(i)(2)(E)')},
     {doc:'Brief on the merits (SCOTX/CCA)', words:'15,000 words', pages:'&mdash;', cite:T('9.4(i)(2)')},
-    {doc:'Motion or response', words:'4,500 words', pages:'15 pages', cite:T('9.4(i)(2)')}
+    {doc:'Motion for rehearing or response', words:'4,500 words', pages:'15 pages', cite:T('9.4(i)(2)(E)')},
+    {doc:'Other motion or response in the Supreme Court', words:'2,500 words', pages:'10 pages', cite:T('9.4(i)(2)(G)')}
   ]},
   {type:'checklist', icon:'&#128196;', title:'Form of the brief (TRAP 9.4)', items:[
     {t:'Letter-size (8½ × 11) paper; margins about one inch.', cites:[T('9.4')]},
@@ -3520,15 +3546,19 @@ const GUIDES = {
     sections:()=>[
       {type:'steps', icon:'&#128221;', title:'Step 1 — Perfect the appeal (file the notice of appeal)', items:[
         {t:'File a written <b>notice of appeal with the trial-court clerk</b> — this invokes the court of appeals’ jurisdiction and perfects the appeal. (If mistakenly filed first in the appellate court, it is deemed filed that day with the trial-court clerk.)', cites:[T('25.1(a)')]},
-        {t:'The notice must identify the trial court and case number/style, state the date of the judgment or order appealed, state that the party desires to appeal, name the court to which the appeal is taken (if more than one has jurisdiction), and name each appealing party.', cites:[T('25.1(d)')]},
-        {t:'Serve the notice on all parties and pay the court of appeals’ filing fee unless excused (e.g., indigence). A defect in the notice does not defeat the appellate court’s jurisdiction.', cites:[T('25.1(e)')]}
+        {t:'The notice must identify the trial court and case number/style, state the date of the judgment or order appealed, state that the party desires to appeal, name the court to which the appeal is taken (in the Houston district, say it is to “either the First or Fourteenth Court of Appeals”), and name each appealing party.', cites:[T('25.1(d)')]},
+        {t:'Where they apply, the notice must also say: that the appeal is <b>accelerated</b> (and whether it is a parental-termination or child-protection case); that the appellant is presumed <b>indigent</b>; and whether the case is one brought by or against the <b>State or a state agency or officer</b>, or a challenge to a state statute or rule in which the Attorney General is a party — the matters that go to the Fifteenth Court of Appeals.', cites:[T('25.1(d)(6)'),T('25.1(d)(8)'),T('25.1(d)(9)')]},
+        {t:'Serve the notice on all parties to the judgment, and — at or before filing — deliver a copy to each <b>court reporter</b> responsible for the reporter’s record. Pay the court of appeals’ filing fee unless excused (e.g., indigence).', cites:[T('25.1(e)')]},
+        {t:'Promptly file the <b>docketing statement</b> in the court of appeals.', cites:[T('32.1')]},
+        {t:'Any party’s timely notice invokes jurisdiction over all parties; a defect or omission can be cured by an amended notice (freely before the appellant’s brief is filed, by leave afterward). A party who wants to <b>change</b> the judgment must file its own notice of appeal.', cites:[T('25.1(b)'),T('25.1(c)'),T('25.1(g)')]}
       ]},
       {type:'deadlines', icon:'&#9203;', title:'Step 2 — Calendar the deadline to file the notice of appeal', rows:[
         {event:'Standard civil appeal', when:'30 days after the judgment is signed', cite:T('26.1')},
         {event:'If a motion for new trial, motion to modify, motion to reinstate, or request for findings was timely filed', when:'90 days after the judgment is signed', cite:T('26.1(a)')},
         {event:'Accelerated appeal', when:'20 days after the judgment/order is signed (no 90-day extension)', cite:T('26.1(b)')},
         {event:'Restricted appeal', when:'6 months after the judgment is signed', cite:T('26.1(c)')},
-        {event:'Extension of time', when:'within 15 days after the deadline, file the notice + a motion in the appellate court', cite:T('26.3')}
+        {event:'Another party’s notice (cross-appeal)', when:'the applicable period above, or 14 days after the first-filed notice — whichever is later', cite:T('26.1(d)')},
+        {event:'Extension of time', when:'within 15 days after the deadline, file the notice in the trial court + a motion in the appellate court', cite:T('26.3')}
       ]},
       {type:'note', title:'Watch the post-judgment motions',
         body:'A timely <b>motion for new trial, motion to modify the judgment, motion to reinstate</b>, or (where it can be considered) a <b>request for findings of fact and conclusions of law</b> extends the deadline to 90 days and also extends the trial court’s plenary power. Diary both the 30-day and 90-day dates.',
@@ -3560,7 +3590,7 @@ const GUIDES = {
         {event:'State’s notice of appeal (when authorized)', when:'20 days after the order/ruling/sentence appealed', cite:T('26.2(b)')},
         {event:'Extension of time', when:'within 15 days after the deadline, file the notice + a motion', cite:T('26.3')}
       ]},
-      ...txRecord(),
+      ...txRecord(true),
       ...txBriefs(),
       {type:'templates', icon:'&#128190;', title:'Templates', items:['noticeCriminal','docketingStatement','reporterRecordRequest','certCompliance']}
     ]},
@@ -3571,7 +3601,7 @@ const GUIDES = {
       {type:'flag', title:'20 days — accelerated and non-extendable by post-trial motions',
         body:'An interlocutory appeal authorized by statute is an <b>accelerated appeal</b>: the notice of appeal is due within <b>20 days</b> after the order is signed, and a motion for new trial does not extend that time.'},
       {type:'checklist', icon:'&#9989;', title:'Common appealable interlocutory orders (§ 51.014(a))', items:[
-        {t:'Appointing or refusing to vacate a receiver; refusing to wind up a receivership.', cites:[CPRC('§ 51.014(a)')]},
+        {t:'Appointing a receiver or trustee, or overruling a motion to vacate that appointment.', cites:[CPRC('§ 51.014(a)(1)–(2)')]},
         {t:'Certifying or refusing to certify a class action (Tex. R. Civ. P. 42).', cites:[CPRC('§ 51.014(a)')]},
         {t:'Granting or refusing a temporary injunction (or overruling a motion to dissolve one).', cites:[CPRC('§ 51.014(a)')]},
         {t:'Denying a motion for summary judgment based on an official’s or employee’s assertion of immunity; and certain media defendants’ free-speech summary judgments.', cites:[CPRC('§ 51.014(a)')]},
@@ -3581,6 +3611,12 @@ const GUIDES = {
       {type:'note', title:'Permissive interlocutory appeals',
         body:'A trial court may permit an appeal of a controlling question of law as to which there is a substantial ground for difference of opinion if an immediate appeal may materially advance the termination of the litigation (§ 51.014(d)–(f)); the court of appeals must also accept it (procedure in TRAP 28.3).',
         cites:[CPRC('§ 51.014(d)'),T('28.3')]},
+      {type:'steps', icon:'&#128221;', title:'Permissive appeal — how to ask the court of appeals (TRAP 28.3)', items:[
+        {t:'File a <b>petition for permission to appeal</b> in the court of appeals within <b>15 days</b> after the order to be appealed is signed (or after an amended order adding the trial court’s permission is signed). A 15-day extension is available by motion.', cites:[T('28.3(c)'),T('28.3(d)')]},
+        {t:'The petition must contain the notice-of-appeal information, attach the order and every file-marked document material to it, and argue why the order involves a controlling question of law with substantial ground for difference of opinion and how an immediate appeal may materially advance the end of the litigation.', cites:[T('28.3(e)')]},
+        {t:'File the docketing statement with the petition. A response or cross-petition is due within 10 days; a reply within 7 days after the response.', cites:[T('28.3(f)'),T('28.3(i)')]},
+        {t:'If the petition is granted, the notice of appeal is deemed filed that day and the appeal proceeds as an accelerated appeal — no separate notice of appeal is needed, but file a copy of the order with the trial-court clerk.', cites:[T('28.3(k)')]}
+      ]},
       {type:'deadlines', icon:'&#9203;', title:'Deadline & procedure', rows:[
         {event:'Notice of appeal (accelerated)', when:'20 days after the order is signed', cite:T('26.1(b)')},
         {event:'Governed by', when:'the accelerated-appeal rules', cite:T('28.1')}
@@ -3602,8 +3638,22 @@ const GUIDES = {
       {type:'steps', icon:'&#128221;', title:'How to file (TRAP 52)', items:[
         {t:'File a petition captioned <b>“In re [relator]”</b> in the court of appeals (or a high court). With concurrent jurisdiction, file first in the court of appeals absent a compelling reason.', cites:[T('52.1'),T('52.3(f)')]},
         {t:'The petition must contain the identity of parties/counsel, table of contents, index of authorities, statement of the case, statement of jurisdiction, issues presented, statement of facts, argument, and prayer.', cites:[T('52.3')]},
-        {t:'Include the required <b>certification</b> that every factual statement is supported by competent evidence in the appendix or record.', cites:[T('52.3(j)')]},
-        {t:'File a <b>sworn or certified record/appendix</b> — a copy of every material document from the underlying proceeding plus relevant testimony (or a statement that none was adduced).', cites:[T('52.7'),T('52.3(k)')]}
+        {t:'Include the required <b>certification</b> that every factual statement is supported by competent evidence in the appendix or record.', cites:[T('52.3(k)')]},
+        {t:'File a <b>sworn or certified record/appendix</b> — a copy of every material document from the underlying proceeding plus relevant testimony (or a statement that none was adduced). The appendix must include a certified or sworn copy of the order complained of. Serve the record on every party.', cites:[T('52.7'),T('52.3(l)')]},
+        {t:'In the <b>Supreme Court</b>, the petition must open with an <b>introduction</b> (up to 1,000 words) summarizing why relief should be granted, must state the compelling reason if it was not first presented to the court of appeals, and must cite the record to show each issue was preserved.', cites:[T('52.3(a)'),T('52.3(f)'),T('52.3(g)')]},
+        {t:'Need the trial court stopped while the petition is pending? File a <b>motion for temporary relief</b> (a stay) with the petition, and certify that you notified or made a diligent effort to notify all parties by expedited means.', cites:[T('52.10')]}
+      ]},
+      ...(state.circuit==='CCA' ? [{type:'flag', title:'Court of Criminal Appeals — a motion for leave to file is required',
+        body:'In the Court of Criminal Appeals, a <b>motion for leave to file</b> must accompany an original petition for mandamus, habeas corpus, prohibition, or other extraordinary writ. If leave is denied, no motion for rehearing or reconsideration will be entertained.', cites:[T('72.1'),T('72.2')]}] : []),
+      {type:'checklist', icon:'&#9989;', title:'What happens after filing', items:[
+        {t:'<b>No response is required unless the court orders one</b> — and the court will not grant relief (other than temporary relief) until a response has been filed or requested.', cites:[T('52.4')]},
+        {t:'The court may deny the petition outright, or — if it tentatively thinks relief may be warranted — request a response, set the case for argument, and (in the Supreme Court) order full briefing.', cites:[T('52.8')]},
+        {t:'A motion for rehearing is due within <b>15 days</b> after the final order.', cites:[T('52.9')]}
+      ]},
+      {type:'wordlimits', icon:'&#128207;', title:'Length — petition and response', rows:[
+        {doc:'Court of appeals', words:'15,000 words', pages:'50 pages', cite:T('9.4(i)(2)(B)')},
+        {doc:'Supreme Court (including the introduction)', words:'6,500 words', pages:'20 pages', cite:T('9.4(i)(2)(D)')},
+        {doc:'Court of Criminal Appeals (non-death-penalty)', words:'4,500 words', pages:'15 pages', cite:T('9.4(i)(2)(E)')}
       ]},
       {type:'templates', icon:'&#128190;', title:'Templates', items:['certCompliance']}
     ]},
@@ -3616,7 +3666,10 @@ const GUIDES = {
         {event:'Motion for en banc reconsideration', when:'same 15-day period (with or without a rehearing motion)', cite:T('49.5')}
       ]},
       {type:'checklist', icon:'&#9989;', title:'Contents & length', items:[
-        {t:'State clearly the points relied on for rehearing.', cites:[T('49.1')]},
+        {t:'State clearly the issues relied on for rehearing.', cites:[T('49.1')]},
+        {t:'<b>No response</b> need be filed unless the court requests one; a motion for rehearing will not be granted unless a response has been filed or requested.', cites:[T('49.2')]},
+        {t:'Need more time? File a Rule 10.5(b) motion no later than 15 days after the motion’s due date. No certificate of conference is required.', cites:[T('49.9'),T('49.12')]},
+        {t:'If the court changes its judgment or issues a different opinion, a further motion may be filed within 15 days.', cites:[T('49.4'),T('49.6')]},
         {t:'En banc reconsideration should address the en banc standard (necessary to secure or maintain uniformity, or extraordinary circumstances).', cites:[T('41.2(c)')]},
         {t:'Length: 4,500 words (computer-generated) or 15 pages.', cites:[T('9.4(i)(2)')]},
         {t:'A motion for rehearing is <b>not</b> a prerequisite to a petition for review or PDR.', cites:[T('49.10')]}
@@ -3641,7 +3694,7 @@ const GUIDES = {
         {t:'Prayer; appendix.', cites:[T('53.2')]}
       ]},
       {type:'note', title:'Review is discretionary',
-        body:'The Court considers factors such as conflicts among the courts of appeals, an important or unsettled question of law, construction or validity of a statute, constitutional questions, and error important to the jurisprudence of the State. Length: 4,500 words / 15 pages; merits briefs 15,000 words.',
+        body:'The Court considers factors such as conflicts among the courts of appeals, an important or unsettled question of law, construction or validity of a statute, constitutional questions, and error important to the jurisprudence of the State. Length: 6,500 words / 20 pages, including the introduction (as amended effective Jan. 1, 2026); merits briefs 15,000 words.',
         cites:[T('56.1'),T('9.4(i)(2)')]},
       {type:'templates', icon:'&#128190;', title:'Templates', items:['certCompliance']}
     ]},
@@ -3692,8 +3745,8 @@ const GUIDES = {
         {event:'Notice of restricted appeal', when:'6 months after the judgment or order is signed', cite:T('26.1(c)')}
       ]},
       {type:'note', title:'Notice requirements',
-        body:'The notice of appeal must state that the appeal is restricted and that the party did not participate at trial and did not timely file a post-judgment motion or request for findings.',
-        cites:[T('25.1(d)')]},
+        body:'The notice of appeal must state that the appellant is a party affected by the judgment who did not participate — in person or through counsel — in the hearing that resulted in it, and that the appellant did not timely file a post-judgment motion, a request for findings of fact and conclusions of law, or a notice of appeal. If the appellant has no lawyer, the appellant must <b>verify</b> the notice.',
+        cites:[T('25.1(d)(7)')]},
       {type:'templates', icon:'&#128190;', title:'Templates', items:['noticeCivil']}
     ]},
 
@@ -3702,11 +3755,11 @@ const GUIDES = {
     sections:()=>[
       {type:'checklist', icon:'&#9989;', title:'Extend the time to file the notice of appeal (TRAP 26.3)', items:[
         {t:'Within <b>15 days</b> after the deadline, file the notice of appeal in the trial court <b>and</b> a motion for extension in the appellate court.', cites:[T('26.3')]},
-        {t:'The motion must comply with TRAP 10.5(b): the deadline, the facts relied on, and the length of the extension requested.', cites:[T('10.5(b)')]}
+        {t:'The motion must state the deadline and the facts that reasonably explain the need for an extension, identify the trial court, and give the date of the judgment or order and the trial-court case number and style.', cites:[T('10.5(b)(2)')]}
       ]},
       {type:'note', title:'Extending briefing / record deadlines',
-        body:'Motions to extend time for the record or briefs are also governed by TRAP 10.5(b); reasonable extensions are commonly granted on a showing of good cause.',
-        cites:[T('10.5(b)')]},
+        body:'<b>Briefs:</b> file a motion — before or after the brief is due — stating the deadline, the length of extension sought, the facts that reasonably explain the need, and the number of previous extensions. <b>Record:</b> the trial-court clerk or court reporter requests the extension; each is limited to 30 days (10 days in an accelerated appeal).',
+        cites:[T('10.5(b)(1)'),T('38.6(d)'),T('35.3(c)')]},
       {type:'templates', icon:'&#128190;', title:'Templates', items:['motionExtend']}
     ]},
 
@@ -3719,7 +3772,9 @@ const GUIDES = {
         {t:'A motion may be decided without an oral hearing.', cites:[T('10.3')]}
       ]},
       {type:'wordlimits', icon:'&#128207;', title:'Length', rows:[
-        {doc:'Motion or response', words:'4,500 words', pages:'15 pages', cite:T('9.4(i)(2)')}
+        {doc:'Motion for rehearing or response', words:'4,500 words', pages:'15 pages', cite:T('9.4(i)(2)(E)')},
+        {doc:'Other motion or response in the Supreme Court', words:'2,500 words', pages:'10 pages', cite:T('9.4(i)(2)(G)')},
+        {doc:'Other motions in a court of appeals', words:'no TRAP word limit', pages:'&mdash;', cite:T('10.1')}
       ]},
       {type:'templates', icon:'&#128190;', title:'Templates', items:['motionExtend','certCompliance']}
     ]},
@@ -3746,11 +3801,11 @@ const GUIDES = {
       var rule = scotx ? '55' : '70';
       var court = scotx ? 'Supreme Court of Texas' : 'Court of Criminal Appeals';
       return [
-        {type:'note', icon:'&#8505;', title:'Which rule governs', body:'Merits briefing in the <b>'+court+'</b> is governed by <b>TRAP '+rule+'</b> &mdash; <b>not</b> TRAP 38, which applies in the courts of appeals. Briefs on the merits are filed after the court grants review, or when the court requests them.', cites:[T(rule)]},
+        {type:'note', icon:'&#8505;', title:'Which rule governs', body:'Merits briefing in the <b>'+court+'</b> is governed by <b>TRAP '+rule+'</b> &mdash; <b>not</b> TRAP 38, which applies in the courts of appeals. '+(scotx?'A brief on the merits <b>must not be filed unless the Court orders it</b>; the Court may order merits briefs with or without granting the petition.':'Briefs on the merits are filed after the court grants review.'), cites:[T(scotx?'55.1':'70.1')]},
         {type:'checklist', icon:'&#9989;', title:'Essentials', items:[
           {t:'The party who sought review files the opening brief on the merits; the opposing party responds; a reply may follow.', cites:[T(rule)]},
-          {t:'Typeface, format, and length follow the general form rule &mdash; confirm the current word limit for a merits brief.', cites:[T('9.4')]},
-          {t:'A party may adopt by reference all or part of a brief already filed in the court of appeals.', cites:[T(rule)]}
+          {t:'Length: <b>15,000 words</b> (50 pages if not computer-generated); a reply brief is limited to 7,500 words. Typeface and format follow the general form rule.', cites:[T('9.4(i)(2)')]},
+          {t:(scotx?'As a brief on the merits or a brief in response, a party may file the brief that party filed in the court of appeals.':'The brief must comply with Rules 9 and 38 (the court-of-appeals briefing rules), except that no appendix is required. The court may direct or permit additional briefs.'), cites:[T(scotx?'55.5':'70.3')]}
         ]}
       ];
     }
@@ -3768,7 +3823,7 @@ const GUIDES = {
           {event:'Brief on the merits', when:'30 days after the clerk’s briefing notice (petitioner); 30 days response; 15 days reply', cite:T('55.7')},
           {event:'&mdash; to extend it', when:'file a Rule 10.5(b) motion, before or after the brief is due', cite:T('55.7')}
         ]},
-        {type:'note', title:'What the motion must say', body:'An extension motion (other than one to extend a notice of appeal) must state the deadline, the length of the extension sought, the facts explaining the need, and the number of previous extensions.', cites:[T('10.5(b)')]}
+        {type:'note', title:'What the motion must say', body:'An extension motion must state the deadline, the length of the extension sought, the facts explaining the need, and the number of previous extensions. A motion to extend the time for the petition itself must also identify the court of appeals, the date of its judgment, its case number and style, and the date and disposition of every motion for rehearing or en banc reconsideration.', cites:[T('10.5(b)(1)'),T('10.5(b)(3)')]}
       ] : [
         {type:'note', title:'No notice of appeal here', body:'The notice of appeal (TRAP 26.1) perfects an appeal to a court of appeals — it is not filed in the Court of Criminal Appeals. Here you extend the time to file a <b>petition for discretionary review (PDR)</b> or a <b>brief on the merits</b>.'},
         {type:'deadlines', icon:'&#9203;', title:'Deadlines & extensions', rows:[
@@ -3777,7 +3832,7 @@ const GUIDES = {
           {event:'Brief on the merits', when:'30 days after review is granted (petitioner); 30 days response', cite:T('70.1')},
           {event:'&mdash; to extend it', when:'Rule 70 has no brief-specific extension — use the general motion to extend', cite:T('10.5(b)')}
         ]},
-        {type:'note', title:'What the motion must say', body:'An extension motion (other than one to extend a notice of appeal) must state the deadline, the length of the extension sought, the facts explaining the need, and the number of previous extensions.', cites:[T('10.5(b)')]}
+        {type:'note', title:'What the motion must say', body:'An extension motion must state the deadline, the length of the extension sought, the facts explaining the need, and the number of previous extensions. A motion to extend the time for the petition itself must also identify the court of appeals, the date of its judgment, its case number and style, and the date and disposition of every motion for rehearing or en banc reconsideration.', cites:[T('10.5(b)(1)'),T('10.5(b)(3)')]}
       ];
     }
   },
@@ -3789,7 +3844,7 @@ const GUIDES = {
         {t:'An <b>accelerated appeal</b> is a faster track that applies to <b>statutory interlocutory appeals</b> (CPRC § 51.014), quo warranto appeals, and — by statute — <b>parental-termination and child-protection</b> appeals, among others.', cites:[T('28.1'),CPRC('§ 51.014')]},
         {t:'The notice of appeal is due <b>20 days</b> after the judgment or order is signed, and a motion for new trial does <b>not</b> extend that time.', cites:[T('26.1(b)')]},
         {t:'The appellate record is due <b>10 days</b> after the notice of appeal is filed.', cites:[T('35.1(b)')]},
-        {t:'Briefing is expedited and the appeal is given precedence; the court may shorten times and act quickly.', cites:[T('28.1')]},
+        {t:'Briefing is faster too: the appellant’s and appellee’s briefs are each due in <b>20 days</b> instead of 30. The court may hear the appeal on the original papers and may even allow submission without briefs.', cites:[T('38.6'),T('28.1(e)')]},
         {t:'<b>Accelerated appeals are civil.</b> TRAP 28.1 is a civil track — no criminal matter is listed. Criminal cases have their own <b>expedited</b> route: habeas corpus, bail, and extradition appeals (the record is due in 15 days and the case is decided on submission), and the State’s appeals get docket precedence. A <b>death-penalty</b> case is an automatic direct appeal straight to the Court of Criminal Appeals, bypassing the intermediate courts.', cites:[T('31'),CCPch('44','art. 44.01'),CCPch('37','art. 37.071')]}
       ]},
       {type:'checklist', icon:'&#9878;', title:'Texas oddities worth knowing', items:[
@@ -3801,7 +3856,7 @@ const GUIDES = {
         {t:'<b>Error preservation is strict.</b> You generally must have made a timely, specific request, objection, or motion in the trial court and obtained a ruling.', cites:[T('33.1')]},
         {t:'<b>No rehearing prerequisite.</b> A motion for rehearing in the court of appeals is not required before a petition for review or a PDR.', cites:[T('49.10')]},
         {t:'<b>Two Houston courts.</b> The First and Fourteenth Courts of Appeals share the same geographic district; cases are assigned between them.'},
-        {t:'<b>The Fifteenth Court of Appeals</b> (effective Sept. 1, 2023) has statewide civil jurisdiction over cases involving the State or state agencies and appeals from the new Texas Business Court.'},
+        {t:'<b>The Fifteenth Court of Appeals</b> (created by 2023 legislation; it began hearing cases Sept. 1, 2024) has statewide civil jurisdiction over cases involving the State or state agencies and appeals from the new Texas Business Court.'},
         {t:'<b>Supersedeas.</b> To suspend enforcement of a judgment during the appeal, post a supersedeas bond or other security.', cites:[T('24')]},
         {t:'<b>Mandamus standard.</b> Extraordinary relief requires a clear abuse of discretion and no adequate remedy by appeal.', cites:[CITE.walker,CITE.prudential]},
         {t:'<b>eFileTexas.</b> Electronic filing is mandatory for attorneys statewide through the eFileTexas portal.', cites:[T('9.2')]}
@@ -4002,34 +4057,38 @@ const TEMPLATES = {
       P('SKELETON TEMPLATE — shows the required sections, not a finished brief. Supply your own facts, argument, and authorities; verify every rule and citation before filing.',{italic:true,align:'center',spaceAfter:240}),
       P('No. [____]',{align:'center'}),
       P('IN THE '+(c.name?c.name.toUpperCase():'[____] COURT OF APPEALS')+' OF TEXAS',{align:'center',spaceAfter:240}),
-      P('JORDAN AVERY, Appellant,',{align:'center'}), P('v.',{align:'center'}), P('MERIDIAN FREIGHT SYSTEMS, INC., Appellee.',{align:'center',spaceAfter:240}),
+      P('[APPELLANT NAME], Appellant,',{align:'center'}), P('v.',{align:'center'}), P('[APPELLEE NAME], Appellee.',{align:'center',spaceAfter:240}),
       P('On Appeal from the [___] District Court of [County] County, Texas',{align:'center'}),
       P('Cause No. [____], Hon. [Judge]',{align:'center',spaceAfter:240}),
       P('BRIEF OF APPELLANT',{style:'title'}),
       P('IDENTITY OF PARTIES AND COUNSEL',{style:'h1'}),
-      P('Appellant: Jordan Avery — [counsel, firm, address]. Appellee: Meridian Freight Systems, Inc. — [counsel, firm, address].',{spaceAfter:120}),
+      P('Appellant: [name] — [counsel, firm, address]. Appellee: [name] — [counsel, firm, address]. [List every party to the trial court’s judgment and all trial and appellate counsel.]',{spaceAfter:120}),
       P('TABLE OF CONTENTS',{style:'h1'}),
-      P('Index of Authorities … · Statement of the Case … · Issues Presented … · Statement of Facts … · Summary of the Argument … · Argument … · Prayer …',{spaceAfter:120}),
+      P('Index of Authorities … · Statement of the Case … · Statement Regarding Oral Argument … · Issues Presented … · Statement of Facts … · Summary of the Argument … · Argument … · Prayer … · Appendix …',{spaceAfter:120}),
       P('INDEX OF AUTHORITIES',{style:'h1'}),
       P('[Cases and rules relied on, alphabetically, with page references.]',{spaceAfter:120}),
       P('STATEMENT OF THE CASE',{style:'h1'}),
-      P('This is an appeal from a [summary judgment / take-nothing judgment] rendered [date] disposing of all claims. Appellant timely perfected this appeal. (TRAP 38.1(d).)',{spaceAfter:120}),
+      P('[Concisely state the nature of the case, the course of proceedings, and the trial court’s disposition, with record references — seldom more than one-half page. (TRAP 38.1(d).)]',{spaceAfter:120}),
+      P('STATEMENT REGARDING ORAL ARGUMENT',{style:'h1'}),
+      P('[Explain why oral argument should or should not be permitted. (TRAP 38.1(e).)]',{spaceAfter:120}),
       P('ISSUES PRESENTED',{style:'h1'}),
-      P('1. Whether the trial court erred in granting summary judgment where the evidence raises a genuine issue of material fact as to [element].',{spaceAfter:120}),
+      P('[State concisely each issue or point presented for review. (TRAP 38.1(f).)]',{spaceAfter:120}),
       P('STATEMENT OF FACTS',{style:'h1'}),
       P('[Concise statement of the material facts, with citations to the clerk’s record (CR __) and reporter’s record (RR __).]',{spaceAfter:120}),
       P('SUMMARY OF THE ARGUMENT',{style:'h1'}),
-      P('The judgment should be reversed. Viewing the evidence in the light most favorable to appellant, a reasonable factfinder could find [fact]; the trial court instead resolved a disputed fact issue, which is error.',{spaceAfter:120}),
+      P('[A succinct, clear, and accurate statement of the arguments made in the body of the brief — not a repetition of the issues. (TRAP 38.1(h).)]',{spaceAfter:120}),
       P('ARGUMENT',{style:'h1'}),
-      P('I. Standard of Review. This Court reviews a summary judgment de novo, taking evidence favorable to the nonmovant as true and indulging every reasonable inference in the nonmovant’s favor. [Cite controlling Texas authority.]',{}),
-      P('II. A genuine issue of material fact precludes summary judgment. [Apply the standard to the record; explain the specific fact dispute with CR/RR cites.]',{spaceAfter:120}),
+      P('I. Standard of Review. [State the standard of review for each issue, citing controlling Texas authority.]',{}),
+      P('II. [Argument heading]. [A clear and concise argument for each contention, with citations to authorities and to the record (CR/RR). (TRAP 38.1(i).)]',{spaceAfter:120}),
       P('PRAYER',{style:'h1'}),
-      P('Appellant respectfully asks the Court to reverse the judgment and remand for trial, and for all other relief to which appellant is entitled.',{spaceAfter:240}),
+      P('Appellant respectfully asks the Court to [state the precise relief sought], and for all other relief to which appellant is entitled.',{spaceAfter:240}),
       P('/s/ [Attorney]',{}), P('Counsel for Appellant',{spaceAfter:120}),
       P('CERTIFICATE OF COMPLIANCE',{style:'h1'}),
       P('This brief contains [____] words per TRAP 9.4(i), in 14-point Times New Roman. /s/ [Attorney]',{spaceAfter:120}),
       P('CERTIFICATE OF SERVICE',{style:'h1'}),
-      P('I certify that this brief was served on all counsel of record on [date] per TRAP 9.5. /s/ [Attorney]',{})
+      P('I certify that this brief was served on all counsel of record on [date] per TRAP 9.5. /s/ [Attorney]',{spaceAfter:120}),
+      P('APPENDIX',{style:'h1'}),
+      P('[In a civil case: the trial court’s judgment or other appealable order; any jury charge and verdict or findings of fact and conclusions of law; and the text of any rule, statute, or contract provision on which the argument is based. (TRAP 38.1(k).)]',{})
     ]}
 };
 
