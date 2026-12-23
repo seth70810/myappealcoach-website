@@ -10,6 +10,12 @@ scotus-courtroom.jpg
   https://creativecommons.org/licenses/by/2.0
   Changes: center-cropped to 4:3 and resized to 1600x1200.
 
+houston-appeals-courtroom.jpg
+  Courtroom of the First and Fourteenth Courts of Appeals, Houston. Made from
+  photographs provided by MyAppealCoach (Oct 18, 2021), combined and retouched to
+  remove people and papers; small areas behind them were rebuilt. Resized to
+  1600x1200.
+
 texas-courtroom.jpg
   Supreme Court of Texas courtroom. Photograph provided by MyAppealCoach;
   resized to 1600x1200.
